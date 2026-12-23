@@ -15,14 +15,16 @@
     --navy:#0a1730; --navy-2:#0e2044; --orange:#ff7a1a; --orange-2:#ffa04d;
     --bg:#f5f7fc; --surface:#ffffff;
     --ink:#101a2e; --muted:#54637c; --line:#dde4f2;
-    --hero-ink:#f4f7ff; --hero-muted:#b9c6e2;
-    --radius:20px;
+    --hero-ink:#f4f7ff; --hero-muted:#c3d0ea;
+    --orange-text:#b34a06;
+    --radius:24px;
     --shadow:0 18px 44px -20px rgba(10,23,48,.28);
   }
   @media (prefers-color-scheme: dark){
     :root{
       --bg:#060c1a; --surface:#0c1628;
-      --ink:#eef3ff; --muted:#9fb0cf; --line:#1c2c4c;
+      --ink:#eef3ff; --muted:#aebdd9; --line:#1c2c4c;
+      --orange-text:#ffa04d;
       --shadow:0 18px 44px -20px rgba(0,0,0,.65);
     }
   }
@@ -32,7 +34,7 @@
   body{
     margin:0; background:var(--bg); color:var(--ink);
     font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
-    font-size:16.5px; line-height:1.65;
+    font-size:17px; line-height:1.7;
     padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
   }
   h1,h2,h3{font-family:"Plus Jakarta Sans","Manrope",sans-serif; line-height:1.15; margin:0; letter-spacing:-.01em}
@@ -43,11 +45,16 @@
   .brand{display:flex; align-items:center; gap:11px; text-decoration:none; color:var(--hero-ink); font-family:"Plus Jakarta Sans",sans-serif; font-weight:800; font-size:1.05rem; white-space:nowrap}
   .brand img{width:36px; height:36px; border-radius:50%; object-fit:cover; object-position:50% 22%; border:2px solid var(--orange)}
   .nav-links{margin-left:auto; display:flex; gap:4px; flex-wrap:wrap; justify-content:flex-end}
-  .nav-links a{color:var(--hero-muted); text-decoration:none; font-weight:600; font-size:.92rem; padding:9px 12px; border-radius:10px; min-height:38px; display:inline-flex; align-items:center}
+  .nav-links a{color:var(--hero-muted); text-decoration:none; font-weight:600; font-size:.95rem; padding:10px 14px; border-radius:999px; min-height:44px; display:inline-flex; align-items:center}
   .nav-links a:hover{color:#fff; background:rgba(255,255,255,.09)}
   .nav-cta{background:var(--orange)!important; color:#1a0e02!important; font-weight:800!important}
   .nav-cta:hover{background:var(--orange-2)!important}
-  @media (max-width:680px){ .nav-links a:not(.nav-cta){display:none} }
+  @media (max-width:680px){
+    .nav-in{flex-wrap:wrap; height:auto; padding-top:10px; padding-bottom:10px; row-gap:8px}
+    .nav-links{order:3; width:100%; margin-left:0; justify-content:flex-start; gap:6px}
+    .nav-links a{padding:8px 13px; min-height:40px; background:rgba(255,255,255,.06)}
+    .nav-links a.active{background:rgba(255,122,26,.22)}
+  }
   .hero{background:radial-gradient(720px 420px at 88% -10%, rgba(255,122,26,.28), transparent 62%), radial-gradient(640px 460px at -8% 110%, rgba(38,92,220,.32), transparent 60%), linear-gradient(160deg, var(--navy-2), var(--navy) 62%); color:var(--hero-ink); overflow:hidden}
   .hero-in{display:grid; grid-template-columns:1.25fr .8fr; gap:52px; align-items:center; padding:72px 22px 80px}
   .hero-badge{display:inline-flex; align-items:center; gap:8px; font-size:.85rem; font-weight:700; color:#ffd9b8; background:rgba(255,122,26,.14); border:1px solid rgba(255,122,26,.45); padding:7px 14px; border-radius:999px; margin-bottom:22px}
@@ -58,35 +65,37 @@
   .hero-role span{color:var(--hero-muted); font-weight:600}
   .hero-loc{display:flex; align-items:center; gap:7px; color:var(--hero-muted); font-weight:600; font-size:.95rem; margin-top:16px}
   .hero-actions{display:flex; flex-wrap:wrap; gap:12px; margin-top:30px}
-  .btn{display:inline-flex; align-items:center; gap:9px; text-decoration:none; font-weight:800; padding:13px 22px; border-radius:13px; font-size:.98rem; min-height:48px; border:1px solid transparent; transition:transform .15s ease, background .15s ease}
+  .btn{display:inline-flex; align-items:center; gap:9px; text-decoration:none; font-weight:800; padding:14px 24px; border-radius:16px; font-size:1rem; min-height:52px; justify-content:center; border:1px solid transparent; transition:transform .15s ease, background .15s ease}
   .btn:hover{transform:translateY(-2px)}
   .btn-primary{background:var(--orange); color:#1a0e02}
   .btn-primary:hover{background:var(--orange-2)}
   .btn-ghost{background:rgba(255,255,255,.06); color:#fff; border-color:rgba(255,255,255,.28)}
   .btn-ghost:hover{background:rgba(255,255,255,.13)}
   .socials{display:flex; gap:10px; margin-top:26px; flex-wrap:wrap}
-  .socials a{width:44px; height:44px; border-radius:12px; display:grid; place-items:center; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.16); color:var(--hero-ink); transition:background .15s ease, transform .15s ease}
+  .socials a{width:48px; height:48px; border-radius:14px; display:grid; place-items:center; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.16); color:var(--hero-ink); transition:background .15s ease, transform .15s ease}
   .socials a:hover{background:rgba(255,122,26,.25); transform:translateY(-2px)}
   .hero-photo{position:relative; justify-self:center; width:min(360px,100%)}
   .hero-photo::before{content:""; position:absolute; inset:18px -18px -18px 18px; border-radius:26px; border:2px solid rgba(255,122,26,.55)}
   .hero-photo img{position:relative; display:block; width:100%; aspect-ratio:4/4.6; object-fit:cover; object-position:50% 18%; border-radius:26px; box-shadow:0 34px 70px -22px rgba(0,0,0,.65)}
   @media (max-width:860px){ .hero-in{grid-template-columns:1fr; gap:42px; padding:48px 22px 64px} .hero-photo{width:min(320px,88%)} }
-  section{padding:72px 0 0}
+  section{padding:72px 0 0; scroll-margin-top:176px}
+  .contact{scroll-margin-top:176px}
+  @media (min-width:681px){ section,.contact{scroll-margin-top:78px} }
   .sec-head{margin-bottom:28px}
-  .sec-tag{display:inline-block; font-size:.8rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:var(--orange); margin-bottom:10px}
+  .sec-tag{display:inline-block; font-size:.8rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:var(--orange-text); margin-bottom:10px}
   .sec-head h2{font-size:clamp(1.65rem,3.4vw,2.2rem); font-weight:800}
   .about p{margin:0 0 14px; color:var(--muted); font-size:1.05rem; max-width:44rem}
   .about p strong{color:var(--ink)}
   .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:22px}
-  .chip{font-size:.85rem; font-weight:700; background:var(--surface); border:1px solid var(--line); padding:7px 14px; border-radius:999px; color:var(--muted)}
+  .chip{font-size:.9rem; font-weight:700; background:var(--surface); border:1px solid var(--line); padding:9px 16px; border-radius:999px; color:var(--muted)}
   .cards{display:grid; grid-template-columns:1fr; gap:20px}
   .sec-intro{color:var(--muted); font-size:1.02rem; margin:-14px 0 26px; max-width:42rem}
   .card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:28px 26px; display:flex; flex-direction:column; transition:transform .18s ease, box-shadow .18s ease}
   .card:hover{transform:translateY(-4px); box-shadow:var(--shadow)}
-  .card .tag{align-self:flex-start; font-size:.76rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; padding:5px 11px; border-radius:999px; margin-bottom:16px; background:color-mix(in srgb, var(--orange) 16%, transparent); color:var(--orange)}
+  .card .tag{align-self:flex-start; font-size:.76rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; padding:5px 11px; border-radius:999px; margin-bottom:16px; background:color-mix(in srgb, var(--orange) 16%, transparent); color:var(--orange-text)}
   .card h3{font-size:1.3rem; font-weight:800}
   .card p{color:var(--muted); font-size:.97rem; margin:10px 0 0; flex:1}
-  .card-link{margin-top:20px; display:inline-flex; align-items:center; gap:7px; font-weight:800; font-size:.95rem; color:var(--orange); text-decoration:none; padding:8px 0; min-height:38px; align-self:flex-start}
+  .card-link{margin-top:20px; display:inline-flex; align-items:center; gap:7px; font-weight:800; font-size:.98rem; color:var(--orange-text); text-decoration:none; padding:10px 2px; min-height:44px; align-self:flex-start}
   .card-link:hover{text-decoration:underline}
   .rows{display:grid; gap:14px}
   .row{display:flex; gap:18px; align-items:flex-start; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:24px 26px}
@@ -101,7 +110,7 @@
   .contact h2{font-size:clamp(1.8rem,4vw,2.4rem); font-weight:800}
   .contact p{color:var(--hero-muted); max-width:34rem; margin:14px auto 0}
   .contact-actions{display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-top:30px}
-  .copy-btn{display:inline-flex; align-items:center; gap:9px; cursor:pointer; font:inherit; font-weight:800; font-size:.98rem; padding:13px 22px; border-radius:13px; min-height:48px; background:rgba(255,255,255,.06); color:#fff; border:1px solid rgba(255,255,255,.28)}
+  .copy-btn{display:inline-flex; align-items:center; gap:9px; cursor:pointer; font:inherit; font-weight:800; font-size:1rem; padding:14px 24px; border-radius:16px; min-height:52px; justify-content:center; background:rgba(255,255,255,.06); color:#fff; border:1px solid rgba(255,255,255,.28)}
   .copy-btn:hover{background:rgba(255,255,255,.13)}
   .contact .socials{justify-content:center}
   footer{padding:40px 0 46px; text-align:center; color:var(--muted); font-size:.92rem}
@@ -184,8 +193,26 @@
   .chip:hover{transform:translateY(-2px);border-color:var(--orange);color:var(--ink);box-shadow:0 10px 22px -14px rgba(255,122,26,.65)}
   .card-link svg{transition:transform .25s ease}
   .card-link:hover svg{transform:translate(2px,-2px)}
+  .skip-link{position:absolute; left:16px; top:-60px; z-index:200; background:var(--orange); color:#1a0e02; font-weight:800; padding:12px 18px; border-radius:12px; text-decoration:none; transition:top .2s ease}
+  .skip-link:focus{top:12px}
+  :focus-visible{outline:3px solid var(--orange-2); outline-offset:3px; border-radius:8px}
+  .hero-hi{display:block; font-family:"Plus Jakarta Sans",sans-serif; font-size:clamp(1.15rem,2.6vw,1.45rem); font-weight:700; color:var(--hero-muted); margin-bottom:6px; animation:heroIn .85s cubic-bezier(.22,.61,.36,1) .04s both}
+  .contact-email{margin-top:18px; font-weight:700; color:#ffd9b8; font-size:1rem; word-break:break-all}
+  .to-top{position:fixed; right:18px; bottom:calc(18px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px))); z-index:90; width:52px; height:52px; border:none; border-radius:50%; background:var(--orange); color:#1a0e02; display:none; place-items:center; cursor:pointer; box-shadow:0 14px 30px -10px rgba(255,122,26,.65)}
+  .to-top.show{display:grid}
+  .to-top:hover{background:var(--orange-2)}
+  @media (max-width:560px){
+    .wrap{padding:0 18px}
+    .hero-actions .btn{flex:1 1 100%}
+    .contact-actions .btn,.contact-actions .copy-btn{flex:1 1 100%}
+    .card{padding:24px 20px}
+    .row{padding:20px 18px; gap:14px}
+    .row .ic{width:44px; height:44px}
+    .project,.contact{padding:32px 22px}
+    section{padding-top:56px}
+  }
   @media print{
-    .scroll-progress,.hero-fx{display:none!important}
+    .scroll-progress,.hero-fx,.to-top,.skip-link{display:none!important}
     .hero-badge,.hero h1,.hero-role,.hero-loc,.hero-actions,.hero .socials,.hero-photo{animation:none!important}
     .js :is(.sec-head,.about p,.chip,.card,.sec-intro,.row,.project,.contact).in{animation:none!important}
   }
@@ -193,6 +220,7 @@
 <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__fxReady)document.documentElement.classList.remove('js');},2500);</script>
 </head>
 <body>
+<a class="skip-link" href="#about">Skip to content</a>
 
 <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
@@ -219,6 +247,7 @@
   <div class="wrap hero-in">
     <div>
       <span class="hero-badge"><span class="dot"></span>AWS Community Builder · Serverless</span>
+      <span class="hero-hi">Hi, I'm</span>
       <h1>Sujal <span class="accent">Shaw</span></h1>
       <p class="hero-role">Founder, CraftyEdge Solutions<br>
         <span class="sr-only">Community Organizer across AI, Cloud and Web3</span>
@@ -256,7 +285,7 @@
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main">
 
   <section id="about" class="about">
     <div class="sec-head">
@@ -381,6 +410,7 @@
       </button>
       <a class="btn btn-ghost" href="https://www.linkedin.com/in/sujalshaw01/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
+    <p class="contact-email">sujalshaw036@gmail.com</p>
     <div class="socials">
       <a href="https://github.com/sujal-shaw1" target="_blank" rel="noopener" aria-label="GitHub"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12Z"/></svg></a>
       <a href="https://x.com/SujalShaw_01" target="_blank" rel="noopener" aria-label="X"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93Zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41Z"/></svg></a>
@@ -389,6 +419,10 @@
   </div>
 
 </main>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
 
 <footer>
   <div class="wrap"><b>Sujal Shaw</b> · Bengaluru · Kolkata, India</div>
@@ -491,6 +525,8 @@
     var h = document.documentElement.scrollHeight - window.innerHeight;
     if (progress) progress.style.transform = 'scaleX(' + (h > 0 ? Math.min(y / h, 1) : 0) + ')';
     if (nav) nav.classList.toggle('scrolled', y > 10);
+    var tt = document.getElementById('toTop');
+    if (tt) tt.classList.toggle('show', y > 600);
     if (heroFx && !reduced && y < window.innerHeight) {
       heroFx.style.transform = 'translateY(' + (y * 0.12) + 'px)';
     }
@@ -500,6 +536,10 @@
     if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
   }, { passive: true });
   onScroll();
+  var toTop = document.getElementById('toTop');
+  if (toTop) toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+  });
 
   /* Pointer effects: card spotlight, hero glow, photo tilt + glare */
   if (finePointer) {
