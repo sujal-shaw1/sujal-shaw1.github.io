@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light" />
-    <meta name="description" content="sujal shaw builds ai and cloud products and brings developers together in rooms of 150+. sleep, work, messages (all time), strength, reply time, weight and phone time excluding social media, tracked daily." />
+    <meta name="description" content="sujal shaw — aws community builder and founder of craftyedge solutions, building ai, cloud and developer communities between bengaluru and kolkata. work, sleep, messages and more, tracked daily." />
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href="data:," />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -105,6 +105,28 @@
         stroke-linejoin: round;
         stroke-linecap: round;
       }
+      .p50 { stroke-width: 0.75; }
+      .p90 {
+        fill: none;
+        stroke: #000;
+        stroke-width: 2;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+      }
+      .chart-legend {
+        display: flex;
+        gap: 18px;
+        font-size: 0.875em;
+        margin-top: 2px;
+      }
+      .chart-legend i {
+        display: inline-block;
+        width: 18px;
+        margin-right: 5px;
+        vertical-align: middle;
+        border-top: 1px solid #000;
+      }
+      .chart-legend .line-thick { border-top-width: 3px; }
       .guide {
         stroke: #b9b9b9;
         stroke-width: 1;
@@ -136,16 +158,13 @@
       .seg-sleep { fill: #d9d9d9; }
       .seg-food { fill: #9a9a9a; }
       .seg-break { fill: #fff; stroke: #d9d9d9; stroke-width: 1; }
-      .hours {
-        display: flex;
-        justify-content: space-between;
-        gap: 8px;
-        color: #767676;
+      .bar-label {
+        fill: #767676;
+        font-family: Garamond, "EB Garamond", "Times New Roman", Times, serif;
         font-size: 11px;
         font-variant-numeric: tabular-nums lining-nums;
-        margin-top: 4px;
       }
-      .hours span { white-space: nowrap; }
+      .day-axis { stroke: #000; stroke-width: 1; }
       .legend {
         display: flex;
         flex-wrap: wrap;
@@ -165,14 +184,21 @@
       .legend .sw-food { background: #9a9a9a; }
       .legend .sw-break { background: #fff; border: 1px solid #d9d9d9; }
       footer { margin-top: 28px; }
-      .links { display: flex; flex-wrap: wrap; gap: 0 20px; }
+      .ambitions { margin: 0; }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0 8px;
+        margin-top: 6px;
+      }
       .links a {
         display: inline-flex;
         align-items: center;
         min-height: 44px;
         padding: 4px 2px;
       }
-      .ambitions { margin-top: 20px; margin-bottom: 0; }
+      .links .sep { color: #767676; }
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
       }
@@ -194,30 +220,14 @@
   <body>
     <main>
       <h1>hi, i&rsquo;m sujal shaw.</h1>
-      <p>
-        i build ai and cloud products, and i bring developers together in
-        rooms of 150+.
-      </p>
-      <p>
-        about five years of organising, 63 events and a 1,500 member
-        community, based between bengaluru and kolkata.
-      </p>
-
+      <p>currently:</p>
       <ul>
-        <li>aws community builder, serverless track, second year</li>
-        <li>core team, aws users group kolkata, since january 2024</li>
+        <li>aws community builder, serverless, second year</li>
+        <li>core team, aws users group kolkata, since 2024</li>
         <li>founder, craftyedge solutions, startup india recognised</li>
-        <li>google cloud arcade facilitator</li>
-        <li>builder of aws devops copilot, deployed on aws</li>
-        <li>building communitypilot for developer communities</li>
+        <li>organised 63 events, rooms of 150+</li>
+        <li>building ai, cloud and developer communities between bengaluru and kolkata</li>
       </ul>
-
-      <p>
-        my work sits where cloud infrastructure, ai tooling and community
-        meet &mdash; products developers use, and places they learn from
-        each other. see what i&rsquo;m building on
-        <a href="https://github.com/sujal-shaw1">github</a>.
-      </p>
 
       <section aria-label="the numbers">
         <div class="grid">
@@ -303,16 +313,16 @@
 
           <article class="chart">
             <div class="chart-head">
-              <span>strength (30 days)</span>
-              <span class="figure">0 a week est.</span>
+              <span>strength (% of days, 30 days)</span>
+              <span class="figure">0% of days est.</span>
             </div>
-            <svg viewBox="0 0 296 114" role="img" aria-label="estimated strength, 29 november to 28 december 2026. gray line is each day, three workouts across the month and none in the final week; black line is the 7-day rolling average, latest 0 a week">
-              <line class="gridline" data-value="1" x1="0" y1="21.0" x2="296" y2="21.0" />
+            <svg viewBox="0 0 296 114" role="img" aria-label="estimated strength as a percentage of days, 29 november to 28 december 2026. gray line is each day, 100 percent on a workout day and 0 otherwise, three workouts across the month and none in the final week; black line is the share of days with a workout over the last 7 days, latest 0 percent">
+              <line class="gridline" data-value="100" x1="0" y1="21.0" x2="296" y2="21.0" />
               <line class="gridline" data-value="0" x1="0" y1="81.0" x2="296" y2="81.0" />
               <polyline class="raw" points="0.0,81.0 10.2,81.0 20.4,81.0 30.6,81.0 40.8,21.0 51.0,81.0 61.2,81.0 71.4,81.0 81.7,81.0 91.9,81.0 102.1,81.0 112.3,21.0 122.5,81.0 132.7,81.0 142.9,81.0 153.1,81.0 163.3,81.0 173.5,81.0 183.7,21.0 193.9,81.0 204.1,81.0 214.3,81.0 224.6,81.0 234.8,81.0 245.0,81.0 255.2,81.0 265.4,81.0 275.6,81.0 285.8,81.0 296.0,81.0" />
               <polyline class="avg" points="0.0,81.0 10.2,81.0 20.4,81.0 30.6,81.0 40.8,69.0 51.0,71.0 61.2,72.4 71.4,72.4 81.7,72.4 91.9,72.4 102.1,72.4 112.3,72.4 122.5,72.4 132.7,72.4 142.9,72.4 153.1,72.4 163.3,72.4 173.5,72.4 183.7,72.4 193.9,72.4 204.1,72.4 214.3,72.4 224.6,72.4 234.8,72.4 245.0,72.4 255.2,81.0 265.4,81.0 275.6,81.0 285.8,81.0 296.0,81.0" />
-              <text class="ylabel" data-value="1" x="1" y="18.0">1</text>
-              <text class="ylabel" data-value="0" x="1" y="78.0">0</text>
+              <text class="ylabel" data-value="100" x="1" y="18.0">100%</text>
+              <text class="ylabel" data-value="0" x="1" y="78.0">0%</text>
               <line class="axis" x1="0" y1="96" x2="296" y2="96" />
                             <line class="tick" data-index="0" x1="0.0" y1="96" x2="0.0" y2="100" />
               <text class="xlabel" data-index="0" x="0.0" y="112" text-anchor="start">nov 29</text>
@@ -330,13 +340,14 @@
           <article class="chart">
             <div class="chart-head">
               <span>reply time to people (30 days)</span>
-              <span class="figure">7 min est.</span>
+              <span class="figure">p50 7m &middot; p90 9m est.</span>
             </div>
-            <svg viewBox="0 0 296 114" role="img" aria-label="estimated reply time, 29 november to 28 december 2026. gray line is each day, between 4 and 13 minutes; black line is the 7-day rolling average, latest 7 minutes. not measured across apps">
+            <svg viewBox="0 0 296 114" role="img" aria-label="estimated reply time, 29 november to 28 december 2026. gray line is each day, between 4 and 13 minutes; thin black line is the 7-day p50, latest 7 minutes; thicker black line is the 7-day p90, latest 9 minutes. not measured across apps">
               <line class="gridline" data-value="10" x1="0" y1="32.0" x2="296" y2="32.0" />
               <line class="gridline" data-value="5" x1="0" y1="72.0" x2="296" y2="72.0" />
               <polyline class="raw" points="0.0,48.0 10.2,64.0 20.4,32.0 30.6,72.0 40.8,56.0 51.0,16.0 61.2,80.0 71.4,40.0 81.7,64.0 91.9,48.0 102.1,24.0 112.3,72.0 122.5,56.0 132.7,8.0 142.9,64.0 153.1,40.0 163.3,32.0 173.5,80.0 183.7,48.0 193.9,64.0 204.1,72.0 214.3,24.0 224.6,56.0 234.8,32.0 245.0,64.0 255.2,48.0 265.4,80.0 275.6,56.0 285.8,72.0 296.0,40.0" />
-              <polyline class="avg" points="0.0,48.0 10.2,56.0 20.4,48.0 30.6,54.0 40.8,54.4 51.0,48.0 61.2,52.6 71.4,51.4 81.7,51.4 91.9,53.7 102.1,46.9 112.3,49.1 122.5,54.9 132.7,44.6 142.9,48.0 153.1,44.6 163.3,42.3 173.5,50.3 183.7,46.9 193.9,48.0 204.1,57.1 214.3,51.4 224.6,53.7 234.8,53.7 245.0,51.4 255.2,51.4 265.4,53.7 275.6,51.4 285.8,58.3 296.0,56.0" />
+              <polyline class="p90" points="0.0,48.0 10.2,49.6 20.4,35.2 30.6,36.8 40.8,38.4 51.0,24.0 61.2,25.6 71.4,25.6 81.7,25.6 91.9,30.4 102.1,20.8 112.3,20.8 122.5,33.6 132.7,17.6 142.9,17.6 153.1,17.6 163.3,17.6 173.5,22.4 183.7,22.4 193.9,22.4 204.1,36.8 214.3,28.8 224.6,28.8 234.8,28.8 245.0,28.8 255.2,28.8 265.4,28.8 275.6,28.8 285.8,41.6 296.0,36.8" />
+              <polyline class="avg p50" points="0.0,48.0 10.2,56.0 20.4,48.0 30.6,56.0 40.8,56.0 51.0,52.0 61.2,56.0 71.4,56.0 81.7,56.0 91.9,56.0 102.1,48.0 112.3,48.0 122.5,56.0 132.7,48.0 142.9,56.0 153.1,48.0 163.3,40.0 173.5,56.0 183.7,48.0 193.9,48.0 204.1,64.0 214.3,48.0 224.6,56.0 234.8,56.0 245.0,56.0 255.2,56.0 265.4,56.0 275.6,56.0 285.8,56.0 296.0,56.0" />
               <text class="ylabel" data-value="10" x="1" y="29.0">10m</text>
               <text class="ylabel" data-value="5" x="1" y="69.0">5m</text>
               <line class="axis" x1="0" y1="96" x2="296" y2="96" />
@@ -351,6 +362,7 @@
               <line class="tick" data-index="28" x1="285.8" y1="96" x2="285.8" y2="100" />
               <text class="xlabel" data-index="28" x="296.0" y="112" text-anchor="end">dec 27</text>
             </svg>
+            <div class="chart-legend"><span><i class="line-thin"></i>p50</span><span><i class="line-thick"></i>p90</span></div>
           </article>
 
           <article class="chart">
@@ -408,60 +420,80 @@
       </section>
 
       <section class="day" aria-labelledby="day-heading">
-        <h2 id="day-heading">one day</h2>
+        <h2 id="day-heading">last 24 hours</h2>
         <p class="note">
           monday to saturday: 15 hours of work, sleep is short, about 4 to
-          5 hours most days, food and breaks in between.<br />
-          sunday is lighter: 8 hours of work, longer sleep at night.
+          5 hours most days, food and breaks in between. sunday is lighter:
+          8 hours of work, longer sleep at night.
         </p>
-        <svg viewBox="0 0 720 18" role="img" aria-label="24 hour day: work midnight to 3 am, break, work 3:30 to 7:30 am, food, sleep from 8 am, about 4.6 hours on average, food and break, work 2:30 to 5:30 pm, break, work 6 to 9 pm, food 9 to 10 pm, work 10 pm to midnight">
-          <rect class="seg-work" x="0" y="1" width="90" height="16" />
-          <rect class="seg-break" x="90" y="1" width="15" height="16" />
-          <rect class="seg-work" x="105" y="1" width="120" height="16" />
-          <rect class="seg-food" x="225" y="1" width="15" height="16" />
-          <rect class="seg-sleep" x="240" y="1" width="138" height="16" />
-          <rect class="seg-food" x="378" y="1" width="15" height="16" />
-          <rect class="seg-break" x="393" y="1" width="42" height="16" />
-          <rect class="seg-work" x="435" y="1" width="90" height="16" />
-          <rect class="seg-break" x="525" y="1" width="15" height="16" />
-          <rect class="seg-work" x="540" y="1" width="90" height="16" />
-          <rect class="seg-food" x="630" y="1" width="30" height="16" />
-          <rect class="seg-work" x="660" y="1" width="60" height="16" />
+        <svg viewBox="0 0 720 100" role="img" aria-label="last 24 hours, monday to saturday: 15 hours of work in black bars, sleep about 4.6 hours in gray bars from 8 am, food and breaks in between">
+          <rect class="seg-work" x="7" y="6.0" width="16" height="72.0" />
+          <rect class="seg-work" x="37" y="6.0" width="16" height="72.0" />
+          <rect class="seg-work" x="67" y="6.0" width="16" height="72.0" />
+          <rect class="seg-break" x="97" y="42.0" width="16" height="36.0" />
+          <rect class="seg-work" x="97" y="6.0" width="16" height="36.0" />
+          <rect class="seg-work" x="127" y="6.0" width="16" height="72.0" />
+          <rect class="seg-work" x="157" y="6.0" width="16" height="72.0" />
+          <rect class="seg-work" x="187" y="6.0" width="16" height="72.0" />
+          <rect class="seg-work" x="217" y="42.0" width="16" height="36.0" />
+          <rect class="seg-food" x="217" y="6.0" width="16" height="36.0" />
+          <rect class="seg-sleep" x="247" y="6.0" width="16" height="72.0" />
+          <rect class="seg-sleep" x="277" y="6.0" width="16" height="72.0" />
+          <rect class="seg-sleep" x="307" y="6.0" width="16" height="72.0" />
+          <rect class="seg-sleep" x="337" y="6.0" width="16" height="72.0" />
+          <rect class="seg-sleep" x="367" y="34.8" width="16" height="43.2" />
+          <rect class="seg-food" x="367" y="6.0" width="16" height="28.8" />
+          <rect class="seg-food" x="397" y="70.8" width="16" height="7.2" />
+          <rect class="seg-break" x="397" y="6.0" width="16" height="64.8" />
+          <rect class="seg-break" x="427" y="42.0" width="16" height="36.0" />
+          <rect class="seg-work" x="427" y="6.0" width="16" height="36.0" />
+          <rect class="seg-work" x="457" y="6.0" width="16" height="72.0" />
+          <rect class="seg-work" x="487" y="6.0" width="16" height="72.0" />
+          <rect class="seg-work" x="517" y="42.0" width="16" height="36.0" />
+          <rect class="seg-break" x="517" y="6.0" width="16" height="36.0" />
+          <rect class="seg-work" x="547" y="6.0" width="16" height="72.0" />
+          <rect class="seg-work" x="577" y="6.0" width="16" height="72.0" />
+          <rect class="seg-work" x="607" y="6.0" width="16" height="72.0" />
+          <rect class="seg-food" x="637" y="6.0" width="16" height="72.0" />
+          <rect class="seg-work" x="667" y="6.0" width="16" height="72.0" />
+          <rect class="seg-work" x="697" y="6.0" width="16" height="72.0" />
+          <line class="day-axis" x1="0" y1="78" x2="720" y2="78" />
+          <text class="bar-label" x="4" y="94" text-anchor="start">12 am</text>
+          <text class="bar-label" x="180" y="94" text-anchor="middle">6 am</text>
+          <text class="bar-label" x="360" y="94" text-anchor="middle">noon</text>
+          <text class="bar-label" x="540" y="94" text-anchor="middle">6 pm</text>
         </svg>
-        <div class="hours" aria-hidden="true">
-          <span>12 am</span>
-          <span>6 am</span>
-          <span>12 pm</span>
-          <span>6 pm</span>
-          <span>12 am</span>
-        </div>
         <div class="legend">
           <span><i class="sw"></i>work, 15 hrs</span>
-          <span><i class="sw sw-sleep"></i>sleep, about 4.6 hrs avg</span>
+          <span><i class="sw sw-sleep"></i>sleep, about 4.6 hrs</span>
           <span><i class="sw sw-food"></i>food</span>
           <span><i class="sw sw-break"></i>breaks</span>
         </div>
       </section>
 
       <footer>
-        <p>
-          building in ai, cloud, or developer community? or want a room full
-          of developers in kolkata or bengaluru? let&rsquo;s talk.
-        </p>
+        <p class="ambitions">we have a short period of time to realize our grand ambitions :)</p>
         <div class="links">
+          <a href="https://x.com/SujalShaw_01">x.com</a>
+          <span class="sep" aria-hidden="true">|</span>
           <a href="https://www.linkedin.com/in/sujalshaw01/">linkedin</a>
-          <a href="https://x.com/SujalShaw_01">x</a>
+          <span class="sep" aria-hidden="true">|</span>
           <a href="https://github.com/sujal-shaw1">github</a>
         </div>
-        <p class="ambitions">we have a short period of time to realize our grand ambitions :)</p>
       </footer>
     </main>
     <script>
       (function () {
         var days = ["nov 29", "nov 30", "dec 1", "dec 2", "dec 3", "dec 4", "dec 5", "dec 6", "dec 7", "dec 8", "dec 9", "dec 10", "dec 11", "dec 12", "dec 13", "dec 14", "dec 15", "dec 16", "dec 17", "dec 18", "dec 19", "dec 20", "dec 21", "dec 22", "dec 23", "dec 24", "dec 25", "dec 26", "dec 27", "dec 28"];
-        var allValues = [[13, 15, 16, 12, 14, 17, 11, 13, 16, 10, 15, 14, 12, 17, 11, 13, 15, 9, 16, 12, 10, 14, 11, 14, 17, 12, 15, 11, 16, 9], [5.0, 4.2, 3.8, 5.5, 4.6, 3.5, 5.2, 4.8, 4.0, 5.8, 3.9, 4.4, 5.0, 3.6, 5.4, 4.7, 4.1, 6.0, 3.7, 4.9, 5.3, 4.3, 5.6, 4.5, 3.5, 5.0, 4.0, 5.5, 3.8, 6.0], [185, 225, 255, 165, 205, 300, 155, 195, 245, 175, 285, 215, 150, 270, 190, 230, 295, 160, 240, 205, 152, 260, 220, 225, 275, 238, 175, 320, 210, 165], [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [8, 6, 10, 5, 7, 12, 4, 9, 6, 8, 11, 5, 7, 13, 6, 9, 10, 4, 8, 6, 5, 11, 7, 10, 6, 8, 4, 7, 5, 9], [100.5, 100.6, 100.5, 100.6, 100.7, 100.6, 100.6, 100.8, 100.7, 100.7, 100.6, 100.8, 100.8, 100.9, 100.7, 100.8, 101.0, 100.9, 100.8, 101.0, 100.9, 101.0, 101.1, 100.8, 101.0, 100.6, 101.2, 100.9, 101.1, 101.4], [3.1, 2.8, 4.2, 3.6, 2.5, 4.6, 3.9, 2.7, 3.4, 4.8, 3.0, 2.6, 4.1, 3.8, 2.9, 4.4, 3.3, 2.4, 4.0, 3.7, 2.8, 4.5, 3.2, 3.3, 2.6, 4.5, 4.0, 2.6, 4.7, null]];
-        var scales = [[8, 18], [3, 6.5], [100, 350], [-0.25, 1.35], [2, 14], [99.9, 101.7], [2, 5.2]];
-        var names = ["work", "sleep", "messages (all time)", "strength", "reply time to people", "weight", "phone time excluding social media"];
+        var allValues = [[13, 15, 16, 12, 14, 17, 11, 13, 16, 10, 15, 14, 12, 17, 11, 13, 15, 9, 16, 12, 10, 14, 11, 14, 17, 12, 15, 11, 16, 9], [5.0, 4.2, 3.8, 5.5, 4.6, 3.5, 5.2, 4.8, 4.0, 5.8, 3.9, 4.4, 5.0, 3.6, 5.4, 4.7, 4.1, 6.0, 3.7, 4.9, 5.3, 4.3, 5.6, 4.5, 3.5, 5.0, 4.0, 5.5, 3.8, 6.0], [185, 225, 255, 165, 205, 300, 155, 195, 245, 175, 285, 215, 150, 270, 190, 230, 295, 160, 240, 205, 152, 260, 220, 225, 275, 238, 175, 320, 210, 165], [0, 0, 0, 0, 100, 0, 0, 0, 0, 0, 0, 100, 0, 0, 0, 0, 0, 0, 100, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [8, 6, 10, 5, 7, 12, 4, 9, 6, 8, 11, 5, 7, 13, 6, 9, 10, 4, 8, 6, 5, 11, 7, 10, 6, 8, 4, 7, 5, 9], [100.5, 100.6, 100.5, 100.6, 100.7, 100.6, 100.6, 100.8, 100.7, 100.7, 100.6, 100.8, 100.8, 100.9, 100.7, 100.8, 101.0, 100.9, 100.8, 101.0, 100.9, 101.0, 101.1, 100.8, 101.0, 100.6, 101.2, 100.9, 101.1, 101.4], [3.1, 2.8, 4.2, 3.6, 2.5, 4.6, 3.9, 2.7, 3.4, 4.8, 3.0, 2.6, 4.1, 3.8, 2.9, 4.4, 3.3, 2.4, 4.0, 3.7, 2.8, 4.5, 3.2, 3.3, 2.6, 4.5, 4.0, 2.6, 4.7, null]];
+        var scales = [[8, 18], [3, 6.5], [100, 350], [-25, 135], [2, 14], [99.9, 101.7], [2, 5.2]];
+        var names = ["work", "sleep", "messages (all time)", "strength (% of days)", "reply time to people", "weight", "phone time excluding social media"];
+        function percentileOf(window, q) {
+          var w = window.slice().sort(function (a, b) { return a - b; });
+          var pos = (w.length - 1) * q;
+          var lo = Math.floor(pos), hi = Math.min(lo + 1, w.length - 1);
+          return w[lo] + (w[hi] - w[lo]) * (pos - lo);
+        }
         function trim(v) {
           return (Math.round(v * 10) / 10).toString().replace(/\.0$/, "");
         }
@@ -469,8 +501,14 @@
           function (v) { return trim(v) + " hrs est."; },
           function (v) { return trim(v) + " hrs est."; },
           function (v) { return v + " messages est."; },
-          function (v) { return v + (v === 1 ? " workout est." : " workouts est."); },
-          function (v) { return v + " min est."; },
+          function (v, i) {
+            var w = allValues[3].slice(Math.max(0, i - 6), i + 1);
+            return Math.round(w.reduce(function (a, b) { return a + b; }, 0) / w.length) + "% of days est.";
+          },
+          function (v, i) {
+            var w = allValues[4].slice(Math.max(0, i - 6), i + 1);
+            return "p50 " + trim(percentileOf(w, 0.5)) + "m \u00b7 p90 " + trim(percentileOf(w, 0.9)) + "m est.";
+          },
           function (v, i) { return v.toFixed(1) + " lb" + (i === 29 ? "" : " est."); },
           function (v, i) { return "about " + v.toFixed(1) + " hrs" + (i >= 23 ? "" : " est."); }
         ];
@@ -491,7 +529,7 @@
           wrap.setAttribute("aria-valuemax", "29");
           wrap.setAttribute("aria-valuenow", current);
           wrap.setAttribute("aria-valuetext", days[current]);
-          wrap.setAttribute("aria-label", names[chartIndex] + " chart. gray line is each day, black line is the 7-day rolling average. use the left and right arrow keys to see each day.");
+          wrap.setAttribute("aria-label", names[chartIndex] + (chartIndex === 4 ? " chart. gray line is each day, thin black line is the 7-day p50, thicker black line is the 7-day p90." : " chart. gray line is each day, black line is the 7-day rolling average.") + " use the left and right arrow keys to see each day.");
           svg.parentNode.insertBefore(wrap, svg);
           wrap.appendChild(svg);
 
@@ -521,13 +559,25 @@
               return window.reduce(function (a, b) { return a + b; }, 0) / window.length;
             });
           }
+          function rollingPercentile(q) {
+            return values.map(function (v, i) {
+              if (v === null) return null;
+              var window = values.slice(Math.max(0, i - 6), i + 1).filter(function (x) { return x !== null; });
+              return percentileOf(window, q);
+            });
+          }
           function layout() {
             plotW = wrap.clientWidth || 296;
             plotH = window.innerWidth <= 640 ? 78 : 96;
             var h = plotH + 18;
             svg.setAttribute("viewBox", "0 0 " + plotW + " " + h);
             svg.querySelector(".raw").setAttribute("points", points(values));
-            svg.querySelector(".avg").setAttribute("points", points(rolling()));
+            if (chartIndex === 4) {
+              svg.querySelector(".avg").setAttribute("points", points(rollingPercentile(0.5)));
+              svg.querySelector(".p90").setAttribute("points", points(rollingPercentile(0.9)));
+            } else {
+              svg.querySelector(".avg").setAttribute("points", points(rolling()));
+            }
             var axis = svg.querySelector(".axis");
             axis.setAttribute("x2", plotW);
             axis.setAttribute("y1", plotH);
