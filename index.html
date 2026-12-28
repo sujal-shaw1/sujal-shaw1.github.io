@@ -7,6 +7,9 @@
     <meta name="description" content="sujal shaw builds ai and cloud products and brings developers together in rooms of 150+. sleep, work, messages (all time), strength, reply time, weight and phone time excluding social media, tracked daily." />
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&display=swap" rel="stylesheet" />
     <meta name="google-site-verification" content="MNTJ6yqH0REVH4fUHZQyVdyKlFFMX-4DPDNworH1FUE" /><meta name="author" content="Sujal Shaw" /><meta name="robots" content="index, follow" /><link rel="canonical" href="https://sujal-shaw1.github.io/" /><meta property="og:type" content="profile" /><meta property="og:title" content="Sujal Shaw | AWS Community Builder" /><meta property="og:url" content="https://sujal-shaw1.github.io/" /><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Sujal Shaw","url":"https://sujal-shaw1.github.io/","jobTitle":"AWS Community Builder (Serverless), Founder CraftyEdge Solutions","sameAs":["https://www.linkedin.com/in/sujalshaw01/","https://github.com/sujal-shaw1","https://x.com/SujalShaw_01","https://www.instagram.com/sujalshaw_0304/"]}</script>
 <title>Sujal Shaw | AWS Community Builder, Founder CraftyEdge</title>
     <style>
@@ -15,68 +18,49 @@
       body {
         margin: 0;
         background: #fff;
-        color: #111;
-        font-family: "Times New Roman", Times, Georgia, serif;
+        color: #000;
+        font-family: Garamond, "EB Garamond", "Times New Roman", Times, serif;
         font-weight: 400;
-        font-size: 20px;
-        line-height: 1.55;
+        font-size: 16px;
+        line-height: 1.25;
         text-rendering: optimizeLegibility;
         padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
       }
-      ::selection { background: #111; color: #fff; }
+      ::selection { background: #000; color: #fff; }
       main {
-        max-width: 796px;
+        max-width: 672px;
         margin: 0 auto;
-        padding: 88px 28px 80px;
+        padding: 32px 20px;
       }
-      h1, h2, p { font-weight: 400; margin: 0; text-wrap: pretty; }
-      h1 { font-size: 34px; line-height: 1.25; letter-spacing: -0.01em; margin-bottom: 18px; text-wrap: balance; }
-      .lede { font-size: 24px; line-height: 1.42; margin-bottom: 20px; text-wrap: balance; }
-      p { margin-bottom: 20px; }
+      h1, h2, p { font-weight: 400; font-size: 16px; margin: 0; text-wrap: pretty; }
+      p { margin-bottom: 12px; }
       a {
-        color: #111;
+        color: #000;
         text-decoration: underline;
-        text-decoration-color: #bdbdbd;
-        text-underline-offset: 3px;
+        text-decoration-color: #b9b9b9;
+        text-underline-offset: 2px;
         text-decoration-thickness: 1px;
-        transition: text-decoration-color 0.15s ease, color 0.15s ease;
       }
-      a:hover { color: #000; text-decoration-color: #111; }
+      a:hover { text-decoration-color: #000; }
       a:focus-visible, .chart-wrap:focus-visible {
-        outline: 2px solid #111;
-        outline-offset: 4px;
-        border-radius: 2px;
+        outline: 1px solid #000;
+        outline-offset: 3px;
       }
-      ul {
-        list-style: none;
-        margin: 32px 0 36px;
-        padding: 0;
-      }
-      li { margin-bottom: 8px; padding-left: 22px; position: relative; line-height: 1.45; }
-      li::before { content: "·"; position: absolute; left: 4px; color: #888; }
-      section { margin-top: 64px; }
-      .numbers { margin-top: 44px; }
-      h2 { font-size: 20px; line-height: 1.35; margin-bottom: 6px; }
-      .hint, .note { color: #666; font-size: 17px; line-height: 1.45; }
-      .hint { margin-bottom: 0; }
-      .note { margin-bottom: 28px; }
+      ul { list-style: none; margin: 16px 0; padding: 0; }
+      li { padding-left: 14px; position: relative; }
+      li::before { content: "·"; position: absolute; left: 2px; color: #767676; }
       .grid {
         display: grid;
         grid-template-columns: 1fr 1fr;
-        column-gap: 28px;
-        row-gap: 44px;
+        column-gap: 40px;
       }
-      .chart { min-width: 0; }
+      .chart { min-width: 0; margin-top: 28px; }
       .chart-head {
         display: flex;
         justify-content: space-between;
         align-items: baseline;
         flex-wrap: wrap;
         gap: 0 6px;
-        font-size: 20px;
-        letter-spacing: -0.01em;
-        line-height: 1.3;
-        margin-bottom: 8px;
       }
       .chart-head .figure {
         margin-left: auto;
@@ -84,31 +68,45 @@
         text-align: right;
         font-variant-numeric: tabular-nums lining-nums;
       }
-      svg { display: block; width: 100%; height: auto; overflow: visible; }
-      .axis { stroke: #111; stroke-width: 1.4; }
-      .gridline { stroke: #e9e9e9; stroke-width: 1; }
-      .tick { stroke: #111; stroke-width: 1; }
-      .ylabel, .xlabel {
-        fill: #8a8a8a;
-        font-family: "Times New Roman", Times, Georgia, serif;
-        font-size: 11px;
-        font-variant-numeric: tabular-nums lining-nums;
-      }
-      .line {
-        fill: none;
-        stroke: #111;
-        stroke-width: 1.25;
-        stroke-linejoin: miter;
-        stroke-linecap: square;
-      }
       .chart-wrap {
         position: relative;
+        margin-top: 6px;
         touch-action: pan-y;
         cursor: crosshair;
         -webkit-tap-highlight-color: transparent;
       }
+      .grid svg { display: block; width: 100%; height: 114px; overflow: visible; }
+      .axis { stroke: #000; stroke-width: 1; }
+      .gridline { stroke: #e4e4e4; stroke-width: 1; }
+      .tick { stroke: #000; stroke-width: 1; }
+      .ylabel, .xlabel {
+        fill: #767676;
+        font-family: Garamond, "EB Garamond", "Times New Roman", Times, serif;
+        font-size: 11px;
+        font-variant-numeric: tabular-nums lining-nums;
+      }
+      .ylabel {
+        paint-order: stroke;
+        stroke: #fff;
+        stroke-width: 3px;
+        stroke-linejoin: round;
+      }
+      .raw {
+        fill: none;
+        stroke: #b9b9b9;
+        stroke-width: 0.75;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+      }
+      .avg {
+        fill: none;
+        stroke: #000;
+        stroke-width: 1.25;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+      }
       .guide {
-        stroke: #9a9a9a;
+        stroke: #b9b9b9;
         stroke-width: 1;
         opacity: 0;
         pointer-events: none;
@@ -120,20 +118,21 @@
         width: max-content;
         max-width: 96%;
         background: #fff;
-        border: 1px solid #111;
-        border-radius: 0;
-        color: #111;
-        font-size: 15px;
-        line-height: 1.35;
+        border: 1px solid #000;
+        color: #000;
+        font-size: 0.875em;
+        line-height: 1.4;
         font-variant-numeric: tabular-nums lining-nums;
-        padding: 3px 7px;
+        padding: 0 6px;
         pointer-events: none;
         opacity: 0;
         white-space: nowrap;
-        transition: opacity 0.08s ease;
       }
       .chart-wrap.active .tooltip { opacity: 1; }
-      .seg-work { fill: #111; }
+      section.day { margin-top: 28px; }
+      .note { margin-bottom: 12px; }
+      .day svg { display: block; width: 100%; height: auto; }
+      .seg-work { fill: #000; }
       .seg-sleep { fill: #d9d9d9; }
       .seg-food { fill: #9a9a9a; }
       .seg-break { fill: #fff; stroke: #d9d9d9; stroke-width: 1; }
@@ -141,76 +140,61 @@
         display: flex;
         justify-content: space-between;
         gap: 8px;
-        color: #8a8a8a;
-        font-size: 13px;
+        color: #767676;
+        font-size: 11px;
         font-variant-numeric: tabular-nums lining-nums;
-        margin-top: 6px;
+        margin-top: 4px;
       }
       .hours span { white-space: nowrap; }
       .legend {
         display: flex;
         flex-wrap: wrap;
-        gap: 6px 24px;
-        color: #444;
-        font-size: 15px;
-        line-height: 1.4;
-        margin-top: 12px;
+        gap: 2px 18px;
+        font-size: 0.875em;
+        margin-top: 8px;
       }
       .legend .sw {
         display: inline-block;
-        width: 10px;
-        height: 10px;
-        margin-right: 6px;
-        vertical-align: -2px;
-        background: #111;
+        width: 9px;
+        height: 9px;
+        margin-right: 5px;
+        vertical-align: -1px;
+        background: #000;
       }
       .legend .sw-sleep { background: #d9d9d9; }
       .legend .sw-food { background: #9a9a9a; }
       .legend .sw-break { background: #fff; border: 1px solid #d9d9d9; }
-      footer { margin-top: 76px; }
-      footer p { margin-bottom: 14px; }
-      .links {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 2px 24px;
-      }
+      footer { margin-top: 28px; }
+      .links { display: flex; flex-wrap: wrap; gap: 0 20px; }
       .links a {
         display: inline-flex;
         align-items: center;
         min-height: 44px;
         padding: 4px 2px;
       }
-      .ambitions { margin-top: 40px; margin-bottom: 0; }
+      .ambitions { margin-top: 20px; margin-bottom: 0; }
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
-        a, .tooltip { transition: none; }
       }
       @media (max-width: 640px) {
-        body { font-size: 19px; line-height: 1.52; }
-        main { padding: 52px 20px 60px; }
-        h1 { font-size: 30px; margin-bottom: 16px; }
-        .lede { font-size: 22px; }
-        ul { margin: 28px 0 32px; }
-        li { margin-bottom: 10px; }
-        section { margin-top: 64px; }
-        .grid { grid-template-columns: 1fr; row-gap: 40px; }
-        .chart-head { font-size: 20px; }
-        .hours { font-size: 14px; gap: 4px; }
-        .legend { gap: 6px 20px; font-size: 15px; }
-        footer { margin-top: 64px; }
+        body { font-size: 12px; }
+        h1, h2, p { font-size: 12px; }
+        .chart { margin-top: 20px; }
+        .grid svg { height: 96px; }
+        .chart-head { min-height: 30px; align-content: start; }
+        .xlabel[data-index="7"], .xlabel[data-index="21"] { display: none; }
       }
       @media print {
         main { padding: 24px 0; }
         .tooltip { display: none; }
         .chart, section, footer { break-inside: avoid; }
-        a { text-decoration-color: #999; }
       }
     </style>
   </head>
   <body>
     <main>
       <h1>hi, i&rsquo;m sujal shaw.</h1>
-      <p class="lede">
+      <p>
         i build ai and cloud products, and i bring developers together in
         rooms of 150+.
       </p>
@@ -235,26 +219,31 @@
         <a href="https://github.com/sujal-shaw1">github</a>.
       </p>
 
-      <section class="numbers" aria-label="the numbers">
+      <section aria-label="the numbers">
         <div class="grid">
           <article class="chart">
             <div class="chart-head">
               <span>work (30 days)</span>
-              <span class="figure">13.3 h a day est.</span>
+              <span class="figure">13.4 h a day est.</span>
             </div>
-            <svg viewBox="0 0 300 108" role="img" aria-label="estimated work backfill, 29 november to 28 december 2026: between 9 and 17 hours a day, averaging about 13.3 hours. final week 22 to 28 december: 14, 17, 12, 15, 11, 16 and 9 hours. not measured">
-              <line class="gridline" x1="0" y1="43.3" x2="300" y2="43.3" />
-              <text class="ylabel" x="1" y="40.3">10</text>
-              <polyline class="line" points="0.0,29.3 10.3,20.0 20.7,15.3 31.0,34.0 41.4,24.7 51.7,10.7 62.1,38.7 72.4,29.3 82.8,15.3 93.1,43.3 103.4,20.0 113.8,24.7 124.1,34.0 134.5,10.7 144.8,38.7 155.2,29.3 165.5,20.0 175.9,48.0 186.2,15.3 196.6,34.0 206.9,43.3 217.2,24.7 227.6,38.7 237.9,24.7 248.3,10.7 258.6,34.0 269.0,20.0 279.3,38.7 289.7,15.3 300.0,48.0" />
-              <line class="axis" x1="0" y1="90" x2="300" y2="90" />
-              <line class="tick" x1="10.3" y1="90" x2="10.3" y2="94" />
-              <text class="xlabel" x="19" y="105" text-anchor="middle">nov 30</text>
-              <line class="tick" x1="82.8" y1="90" x2="82.8" y2="94" />
-              <text class="xlabel" x="82.8" y="105" text-anchor="middle">dec 7</text>
-              <line class="tick" x1="155.2" y1="90" x2="155.2" y2="94" />
-              <text class="xlabel" x="155.2" y="105" text-anchor="middle">dec 14</text>
-              <line class="tick" x1="227.6" y1="90" x2="227.6" y2="94" />
-              <text class="xlabel" x="227.6" y="105" text-anchor="middle">dec 21</text>
+            <svg viewBox="0 0 296 114" role="img" aria-label="estimated work, 29 november to 28 december 2026. gray line is each day, between 9 and 17 hours; black line is the 7-day rolling average, latest 13.4 hours a day. not measured">
+              <line class="gridline" data-value="15" x1="0" y1="28.8" x2="296" y2="28.8" />
+              <line class="gridline" data-value="10" x1="0" y1="76.8" x2="296" y2="76.8" />
+              <polyline class="raw" points="0.0,48.0 10.2,28.8 20.4,19.2 30.6,57.6 40.8,38.4 51.0,9.6 61.2,67.2 71.4,48.0 81.7,19.2 91.9,76.8 102.1,28.8 112.3,38.4 122.5,57.6 132.7,9.6 142.9,67.2 153.1,48.0 163.3,28.8 173.5,86.4 183.7,19.2 193.9,57.6 204.1,76.8 214.3,38.4 224.6,67.2 234.8,38.4 245.0,9.6 255.2,57.6 265.4,28.8 275.6,67.2 285.8,19.2 296.0,86.4" />
+              <polyline class="avg" points="0.0,48.0 10.2,38.4 20.4,32.0 30.6,38.4 40.8,38.4 51.0,33.6 61.2,38.4 71.4,38.4 81.7,37.0 91.9,45.3 102.1,41.1 112.3,41.1 122.5,48.0 132.7,39.8 142.9,42.5 153.1,46.6 163.3,39.8 173.5,48.0 183.7,45.3 193.9,45.3 204.1,54.9 214.3,50.7 224.6,53.5 234.8,54.9 245.0,43.9 255.2,49.4 265.4,45.3 275.6,43.9 285.8,41.1 296.0,43.9" />
+              <text class="ylabel" data-value="15" x="1" y="25.8">15</text>
+              <text class="ylabel" data-value="10" x="1" y="73.8">10</text>
+              <line class="axis" x1="0" y1="96" x2="296" y2="96" />
+                            <line class="tick" data-index="0" x1="0.0" y1="96" x2="0.0" y2="100" />
+              <text class="xlabel" data-index="0" x="0.0" y="112" text-anchor="start">nov 29</text>
+              <line class="tick" data-index="7" x1="71.4" y1="96" x2="71.4" y2="100" />
+              <text class="xlabel" data-index="7" x="71.4" y="112" text-anchor="middle">dec 6</text>
+              <line class="tick" data-index="14" x1="142.9" y1="96" x2="142.9" y2="100" />
+              <text class="xlabel" data-index="14" x="142.9" y="112" text-anchor="middle">dec 13</text>
+              <line class="tick" data-index="21" x1="214.3" y1="96" x2="214.3" y2="100" />
+              <text class="xlabel" data-index="21" x="214.3" y="112" text-anchor="middle">dec 20</text>
+              <line class="tick" data-index="28" x1="285.8" y1="96" x2="285.8" y2="100" />
+              <text class="xlabel" data-index="28" x="296.0" y="112" text-anchor="end">dec 27</text>
             </svg>
           </article>
 
@@ -263,134 +252,162 @@
               <span>sleep (30 days)</span>
               <span class="figure">4.6 h a night est.</span>
             </div>
-            <svg viewBox="0 0 300 108" role="img" aria-label="estimated sleep backfill, 29 november to 28 december 2026: between 3.5 and 6 hours a night, averaging about 4.6 hours. final week 22 to 28 december: 4.5, 3.5, 5, 4, 5.5, 3.8 and 6 hours. not measured">
-              <line class="gridline" x1="0" y1="30.0" x2="300" y2="30.0" />
-              <text class="ylabel" x="1" y="27.0">5</text>
-              <polyline class="line" points="0.0,30.0 10.3,39.6 20.7,44.4 31.0,24.0 41.4,34.8 51.7,48.0 62.1,27.6 72.4,32.4 82.8,42.0 93.1,20.4 103.4,43.2 113.8,37.2 124.1,30.0 134.5,46.8 144.8,25.2 155.2,33.6 165.5,40.8 175.9,18.0 186.2,45.6 196.6,31.2 206.9,26.4 217.2,38.4 227.6,22.8 237.9,36.0 248.3,48.0 258.6,30.0 269.0,42.0 279.3,24.0 289.7,44.4 300.0,18.0" />
-              <line class="axis" x1="0" y1="90" x2="300" y2="90" />
-              <line class="tick" x1="10.3" y1="90" x2="10.3" y2="94" />
-              <text class="xlabel" x="19" y="105" text-anchor="middle">nov 30</text>
-              <line class="tick" x1="82.8" y1="90" x2="82.8" y2="94" />
-              <text class="xlabel" x="82.8" y="105" text-anchor="middle">dec 7</text>
-              <line class="tick" x1="155.2" y1="90" x2="155.2" y2="94" />
-              <text class="xlabel" x="155.2" y="105" text-anchor="middle">dec 14</text>
-              <line class="tick" x1="227.6" y1="90" x2="227.6" y2="94" />
-              <text class="xlabel" x="227.6" y="105" text-anchor="middle">dec 21</text>
+            <svg viewBox="0 0 296 114" role="img" aria-label="estimated sleep, 29 november to 28 december 2026. gray line is each night, between 3.5 and 6 hours; black line is the 7-day rolling average, latest 4.6 hours a night. not measured">
+              <line class="gridline" data-value="6" x1="0" y1="13.7" x2="296" y2="13.7" />
+              <line class="gridline" data-value="5" x1="0" y1="41.1" x2="296" y2="41.1" />
+              <line class="gridline" data-value="4" x1="0" y1="68.6" x2="296" y2="68.6" />
+              <polyline class="raw" points="0.0,41.1 10.2,63.1 20.4,74.1 30.6,27.4 40.8,52.1 51.0,82.3 61.2,35.7 71.4,46.6 81.7,68.6 91.9,19.2 102.1,71.3 112.3,57.6 122.5,41.1 132.7,79.5 142.9,30.2 153.1,49.4 163.3,65.8 173.5,13.7 183.7,76.8 193.9,43.9 204.1,32.9 214.3,60.3 224.6,24.7 234.8,54.9 245.0,82.3 255.2,41.1 265.4,68.6 275.6,27.4 285.8,74.1 296.0,13.7" />
+              <polyline class="avg" points="0.0,41.1 10.2,52.1 20.4,59.4 30.6,51.4 40.8,51.6 51.0,56.7 61.2,53.7 71.4,54.5 81.7,55.2 91.9,47.4 102.1,53.7 112.3,54.5 122.5,48.6 132.7,54.9 142.9,52.5 153.1,49.8 163.3,56.4 173.5,48.2 183.7,50.9 193.9,51.3 204.1,44.7 214.3,49.0 224.6,45.5 234.8,43.9 245.0,53.7 255.2,48.6 265.4,52.1 275.6,51.3 285.8,53.3 296.0,51.7" />
+              <text class="ylabel" data-value="6" x="1" y="10.7">6</text>
+              <text class="ylabel" data-value="5" x="1" y="38.1">5</text>
+              <text class="ylabel" data-value="4" x="1" y="65.6">4</text>
+              <line class="axis" x1="0" y1="96" x2="296" y2="96" />
+                            <line class="tick" data-index="0" x1="0.0" y1="96" x2="0.0" y2="100" />
+              <text class="xlabel" data-index="0" x="0.0" y="112" text-anchor="start">nov 29</text>
+              <line class="tick" data-index="7" x1="71.4" y1="96" x2="71.4" y2="100" />
+              <text class="xlabel" data-index="7" x="71.4" y="112" text-anchor="middle">dec 6</text>
+              <line class="tick" data-index="14" x1="142.9" y1="96" x2="142.9" y2="100" />
+              <text class="xlabel" data-index="14" x="142.9" y="112" text-anchor="middle">dec 13</text>
+              <line class="tick" data-index="21" x1="214.3" y1="96" x2="214.3" y2="100" />
+              <text class="xlabel" data-index="21" x="214.3" y="112" text-anchor="middle">dec 20</text>
+              <line class="tick" data-index="28" x1="285.8" y1="96" x2="285.8" y2="100" />
+              <text class="xlabel" data-index="28" x="296.0" y="112" text-anchor="end">dec 27</text>
             </svg>
           </article>
 
           <article class="chart">
             <div class="chart-head">
               <span>messages (all time)</span>
-              <span class="figure">220 a day est.</span>
+              <span class="figure">230 a day est.</span>
             </div>
-            <svg viewBox="0 0 300 108" role="img" aria-label="estimated messages per day, 29 november to 28 december 2026: between 150 and 320 a day, averaging about 220. final week 22 to 28 december: about 225, 275, 238, 175, 320, 210 and 165">
-              <line class="gridline" x1="0" y1="43.3" x2="300" y2="43.3" />
-              <text class="ylabel" x="1" y="40.3">200</text>
-              <polyline class="line" points="0.0,46.8 10.3,37.5 20.7,30.5 31.0,51.5 41.4,42.2 51.7,20.0 62.1,53.8 72.4,44.5 82.8,32.8 93.1,49.2 103.4,23.5 113.8,39.8 124.1,55.0 134.5,27.0 144.8,45.7 155.2,36.3 165.5,21.2 175.9,52.7 186.2,34.0 196.6,42.2 206.9,54.5 217.2,29.3 227.6,38.7 237.9,37.5 248.3,25.8 258.6,34.5 269.0,49.2 279.3,15.3 289.7,41.0 300.0,51.5" />
-              <line class="axis" x1="0" y1="90" x2="300" y2="90" />
-              <line class="tick" x1="10.3" y1="90" x2="10.3" y2="94" />
-              <text class="xlabel" x="19" y="105" text-anchor="middle">nov 30</text>
-              <line class="tick" x1="82.8" y1="90" x2="82.8" y2="94" />
-              <text class="xlabel" x="82.8" y="105" text-anchor="middle">dec 7</text>
-              <line class="tick" x1="155.2" y1="90" x2="155.2" y2="94" />
-              <text class="xlabel" x="155.2" y="105" text-anchor="middle">dec 14</text>
-              <line class="tick" x1="227.6" y1="90" x2="227.6" y2="94" />
-              <text class="xlabel" x="227.6" y="105" text-anchor="middle">dec 21</text>
+            <svg viewBox="0 0 296 114" role="img" aria-label="estimated messages per day, 29 november to 28 december 2026. gray line is each day, between 150 and 320; black line is the 7-day rolling average, latest about 230 a day">
+              <line class="gridline" data-value="300" x1="0" y1="19.2" x2="296" y2="19.2" />
+              <line class="gridline" data-value="200" x1="0" y1="57.6" x2="296" y2="57.6" />
+              <polyline class="raw" points="0.0,63.4 10.2,48.0 20.4,36.5 30.6,71.0 40.8,55.7 51.0,19.2 61.2,74.9 71.4,59.5 81.7,40.3 91.9,67.2 102.1,25.0 112.3,51.8 122.5,76.8 132.7,30.7 142.9,61.4 153.1,46.1 163.3,21.1 173.5,73.0 183.7,42.2 193.9,55.7 204.1,76.0 214.3,34.6 224.6,49.9 234.8,48.0 245.0,28.8 255.2,43.0 265.4,67.2 275.6,11.5 285.8,53.8 296.0,71.0" />
+              <polyline class="avg" points="0.0,63.4 10.2,55.7 20.4,49.3 30.6,54.7 40.8,54.9 51.0,49.0 61.2,52.7 71.4,52.1 81.7,51.0 91.9,55.4 102.1,48.8 112.3,48.3 122.5,56.5 132.7,50.2 142.9,50.5 153.1,51.3 163.3,44.7 173.5,51.6 183.7,50.2 193.9,47.2 204.1,53.7 214.3,49.8 224.6,50.4 234.8,54.2 245.0,47.9 255.2,48.0 265.4,49.6 275.6,40.4 285.8,43.2 296.0,46.2" />
+              <text class="ylabel" data-value="300" x="1" y="16.2">300</text>
+              <text class="ylabel" data-value="200" x="1" y="54.6">200</text>
+              <line class="axis" x1="0" y1="96" x2="296" y2="96" />
+                            <line class="tick" data-index="0" x1="0.0" y1="96" x2="0.0" y2="100" />
+              <text class="xlabel" data-index="0" x="0.0" y="112" text-anchor="start">nov 29</text>
+              <line class="tick" data-index="7" x1="71.4" y1="96" x2="71.4" y2="100" />
+              <text class="xlabel" data-index="7" x="71.4" y="112" text-anchor="middle">dec 6</text>
+              <line class="tick" data-index="14" x1="142.9" y1="96" x2="142.9" y2="100" />
+              <text class="xlabel" data-index="14" x="142.9" y="112" text-anchor="middle">dec 13</text>
+              <line class="tick" data-index="21" x1="214.3" y1="96" x2="214.3" y2="100" />
+              <text class="xlabel" data-index="21" x="214.3" y="112" text-anchor="middle">dec 20</text>
+              <line class="tick" data-index="28" x1="285.8" y1="96" x2="285.8" y2="100" />
+              <text class="xlabel" data-index="28" x="296.0" y="112" text-anchor="end">dec 27</text>
             </svg>
           </article>
 
           <article class="chart">
             <div class="chart-head">
               <span>strength (30 days)</span>
-              <span class="figure">3 workouts est.</span>
+              <span class="figure">0 a week est.</span>
             </div>
-            <svg viewBox="0 0 300 108" role="img" aria-label="estimated strength backfill, 29 november to 28 december 2026: three workouts across the month, none in the final week 22 to 28 december">
-              <line class="gridline" x1="0" y1="24.4" x2="300" y2="24.4" />
-              <text class="ylabel" x="1" y="21.4">1</text>
-              <line class="gridline" x1="0" y1="76.9" x2="300" y2="76.9" />
-              <text class="ylabel" x="1" y="73.9">0</text>
-              <polyline class="line" points="0.0,76.9 10.3,76.9 20.7,76.9 31.0,76.9 41.4,24.4 51.7,76.9 62.1,76.9 72.4,76.9 82.8,76.9 93.1,76.9 103.4,76.9 113.8,24.4 124.1,76.9 134.5,76.9 144.8,76.9 155.2,76.9 165.5,76.9 175.9,76.9 186.2,24.4 196.6,76.9 206.9,76.9 217.2,76.9 227.6,76.9 237.9,76.9 248.3,76.9 258.6,76.9 269.0,76.9 279.3,76.9 289.7,76.9 300.0,76.9" />
-              <line class="axis" x1="0" y1="90" x2="300" y2="90" />
-              <line class="tick" x1="10.3" y1="90" x2="10.3" y2="94" />
-              <text class="xlabel" x="19" y="105" text-anchor="middle">nov 30</text>
-              <line class="tick" x1="82.8" y1="90" x2="82.8" y2="94" />
-              <text class="xlabel" x="82.8" y="105" text-anchor="middle">dec 7</text>
-              <line class="tick" x1="155.2" y1="90" x2="155.2" y2="94" />
-              <text class="xlabel" x="155.2" y="105" text-anchor="middle">dec 14</text>
-              <line class="tick" x1="227.6" y1="90" x2="227.6" y2="94" />
-              <text class="xlabel" x="227.6" y="105" text-anchor="middle">dec 21</text>
+            <svg viewBox="0 0 296 114" role="img" aria-label="estimated strength, 29 november to 28 december 2026. gray line is each day, three workouts across the month and none in the final week; black line is the 7-day rolling average, latest 0 a week">
+              <line class="gridline" data-value="1" x1="0" y1="21.0" x2="296" y2="21.0" />
+              <line class="gridline" data-value="0" x1="0" y1="81.0" x2="296" y2="81.0" />
+              <polyline class="raw" points="0.0,81.0 10.2,81.0 20.4,81.0 30.6,81.0 40.8,21.0 51.0,81.0 61.2,81.0 71.4,81.0 81.7,81.0 91.9,81.0 102.1,81.0 112.3,21.0 122.5,81.0 132.7,81.0 142.9,81.0 153.1,81.0 163.3,81.0 173.5,81.0 183.7,21.0 193.9,81.0 204.1,81.0 214.3,81.0 224.6,81.0 234.8,81.0 245.0,81.0 255.2,81.0 265.4,81.0 275.6,81.0 285.8,81.0 296.0,81.0" />
+              <polyline class="avg" points="0.0,81.0 10.2,81.0 20.4,81.0 30.6,81.0 40.8,69.0 51.0,71.0 61.2,72.4 71.4,72.4 81.7,72.4 91.9,72.4 102.1,72.4 112.3,72.4 122.5,72.4 132.7,72.4 142.9,72.4 153.1,72.4 163.3,72.4 173.5,72.4 183.7,72.4 193.9,72.4 204.1,72.4 214.3,72.4 224.6,72.4 234.8,72.4 245.0,72.4 255.2,81.0 265.4,81.0 275.6,81.0 285.8,81.0 296.0,81.0" />
+              <text class="ylabel" data-value="1" x="1" y="18.0">1</text>
+              <text class="ylabel" data-value="0" x="1" y="78.0">0</text>
+              <line class="axis" x1="0" y1="96" x2="296" y2="96" />
+                            <line class="tick" data-index="0" x1="0.0" y1="96" x2="0.0" y2="100" />
+              <text class="xlabel" data-index="0" x="0.0" y="112" text-anchor="start">nov 29</text>
+              <line class="tick" data-index="7" x1="71.4" y1="96" x2="71.4" y2="100" />
+              <text class="xlabel" data-index="7" x="71.4" y="112" text-anchor="middle">dec 6</text>
+              <line class="tick" data-index="14" x1="142.9" y1="96" x2="142.9" y2="100" />
+              <text class="xlabel" data-index="14" x="142.9" y="112" text-anchor="middle">dec 13</text>
+              <line class="tick" data-index="21" x1="214.3" y1="96" x2="214.3" y2="100" />
+              <text class="xlabel" data-index="21" x="214.3" y="112" text-anchor="middle">dec 20</text>
+              <line class="tick" data-index="28" x1="285.8" y1="96" x2="285.8" y2="100" />
+              <text class="xlabel" data-index="28" x="296.0" y="112" text-anchor="end">dec 27</text>
             </svg>
           </article>
 
           <article class="chart">
             <div class="chart-head">
               <span>reply time to people (30 days)</span>
-              <span class="figure">7.5 min est.</span>
+              <span class="figure">7 min est.</span>
             </div>
-            <svg viewBox="0 0 300 108" role="img" aria-label="estimated reply time backfill, 29 november to 28 december 2026: replies usually within minutes, between 4 and 13 minutes, averaging about 7.5 minutes. not measured across apps">
-              <line class="gridline" x1="0" y1="34.0" x2="300" y2="34.0" />
-              <text class="ylabel" x="1" y="31.0">10m</text>
-              <polyline class="line" points="0.0,45.2 10.3,56.4 20.7,34.0 31.0,62.0 41.4,50.8 51.7,22.8 62.1,67.6 72.4,39.6 82.8,56.4 93.1,45.2 103.4,28.4 113.8,62.0 124.1,50.8 134.5,17.2 144.8,56.4 155.2,39.6 165.5,34.0 175.9,67.6 186.2,45.2 196.6,56.4 206.9,62.0 217.2,28.4 227.6,50.8 237.9,34.0 248.3,56.4 258.6,45.2 269.0,67.6 279.3,50.8 289.7,62.0 300.0,39.6" />
-              <line class="axis" x1="0" y1="90" x2="300" y2="90" />
-              <line class="tick" x1="10.3" y1="90" x2="10.3" y2="94" />
-              <text class="xlabel" x="19" y="105" text-anchor="middle">nov 30</text>
-              <line class="tick" x1="82.8" y1="90" x2="82.8" y2="94" />
-              <text class="xlabel" x="82.8" y="105" text-anchor="middle">dec 7</text>
-              <line class="tick" x1="155.2" y1="90" x2="155.2" y2="94" />
-              <text class="xlabel" x="155.2" y="105" text-anchor="middle">dec 14</text>
-              <line class="tick" x1="227.6" y1="90" x2="227.6" y2="94" />
-              <text class="xlabel" x="227.6" y="105" text-anchor="middle">dec 21</text>
+            <svg viewBox="0 0 296 114" role="img" aria-label="estimated reply time, 29 november to 28 december 2026. gray line is each day, between 4 and 13 minutes; black line is the 7-day rolling average, latest 7 minutes. not measured across apps">
+              <line class="gridline" data-value="10" x1="0" y1="32.0" x2="296" y2="32.0" />
+              <line class="gridline" data-value="5" x1="0" y1="72.0" x2="296" y2="72.0" />
+              <polyline class="raw" points="0.0,48.0 10.2,64.0 20.4,32.0 30.6,72.0 40.8,56.0 51.0,16.0 61.2,80.0 71.4,40.0 81.7,64.0 91.9,48.0 102.1,24.0 112.3,72.0 122.5,56.0 132.7,8.0 142.9,64.0 153.1,40.0 163.3,32.0 173.5,80.0 183.7,48.0 193.9,64.0 204.1,72.0 214.3,24.0 224.6,56.0 234.8,32.0 245.0,64.0 255.2,48.0 265.4,80.0 275.6,56.0 285.8,72.0 296.0,40.0" />
+              <polyline class="avg" points="0.0,48.0 10.2,56.0 20.4,48.0 30.6,54.0 40.8,54.4 51.0,48.0 61.2,52.6 71.4,51.4 81.7,51.4 91.9,53.7 102.1,46.9 112.3,49.1 122.5,54.9 132.7,44.6 142.9,48.0 153.1,44.6 163.3,42.3 173.5,50.3 183.7,46.9 193.9,48.0 204.1,57.1 214.3,51.4 224.6,53.7 234.8,53.7 245.0,51.4 255.2,51.4 265.4,53.7 275.6,51.4 285.8,58.3 296.0,56.0" />
+              <text class="ylabel" data-value="10" x="1" y="29.0">10m</text>
+              <text class="ylabel" data-value="5" x="1" y="69.0">5m</text>
+              <line class="axis" x1="0" y1="96" x2="296" y2="96" />
+                            <line class="tick" data-index="0" x1="0.0" y1="96" x2="0.0" y2="100" />
+              <text class="xlabel" data-index="0" x="0.0" y="112" text-anchor="start">nov 29</text>
+              <line class="tick" data-index="7" x1="71.4" y1="96" x2="71.4" y2="100" />
+              <text class="xlabel" data-index="7" x="71.4" y="112" text-anchor="middle">dec 6</text>
+              <line class="tick" data-index="14" x1="142.9" y1="96" x2="142.9" y2="100" />
+              <text class="xlabel" data-index="14" x="142.9" y="112" text-anchor="middle">dec 13</text>
+              <line class="tick" data-index="21" x1="214.3" y1="96" x2="214.3" y2="100" />
+              <text class="xlabel" data-index="21" x="214.3" y="112" text-anchor="middle">dec 20</text>
+              <line class="tick" data-index="28" x1="285.8" y1="96" x2="285.8" y2="100" />
+              <text class="xlabel" data-index="28" x="296.0" y="112" text-anchor="end">dec 27</text>
             </svg>
           </article>
 
           <article class="chart">
             <div class="chart-head">
               <span>weight (30 days)</span>
-              <span class="figure">101.4 lb</span>
+              <span class="figure">101.0 lb est.</span>
             </div>
-            <svg viewBox="0 0 300 108" role="img" aria-label="weight, 29 november to 28 december 2026, in pounds: slowly rising from about 100.5 to 101.4. measured 101.4 on 28 december; earlier days estimated, not measured">
-              <line class="gridline" x1="0" y1="44.2" x2="300" y2="44.2" />
-              <text class="ylabel" x="1" y="41.2">101</text>
-              <line class="gridline" x1="0" y1="82.4" x2="300" y2="82.4" />
-              <text class="ylabel" x="1" y="79.4">100</text>
-              <polyline class="line" points="0.0,63.3 10.3,59.5 20.7,63.3 31.0,59.5 41.4,55.6 51.7,59.5 62.1,59.5 72.4,51.8 82.8,55.6 93.1,55.6 103.4,59.5 113.8,51.8 124.1,51.8 134.5,48.0 144.8,55.6 155.2,51.8 165.5,44.2 175.9,48.0 186.2,51.8 196.6,44.2 206.9,48.0 217.2,44.2 227.6,40.4 237.9,51.8 248.3,44.2 258.6,59.5 269.0,36.5 279.3,48.0 289.7,40.4 300.0,28.9" />
-              <line class="axis" x1="0" y1="90" x2="300" y2="90" />
-              <line class="tick" x1="10.3" y1="90" x2="10.3" y2="94" />
-              <text class="xlabel" x="19" y="105" text-anchor="middle">nov 30</text>
-              <line class="tick" x1="82.8" y1="90" x2="82.8" y2="94" />
-              <text class="xlabel" x="82.8" y="105" text-anchor="middle">dec 7</text>
-              <line class="tick" x1="155.2" y1="90" x2="155.2" y2="94" />
-              <text class="xlabel" x="155.2" y="105" text-anchor="middle">dec 14</text>
-              <line class="tick" x1="227.6" y1="90" x2="227.6" y2="94" />
-              <text class="xlabel" x="227.6" y="105" text-anchor="middle">dec 21</text>
+            <svg viewBox="0 0 296 114" role="img" aria-label="weight in pounds, 29 november to 28 december 2026. gray line is each day, measured 101.4 on 28 december and estimated before that; black line is the 7-day rolling average, latest 101.0 pounds">
+              <line class="gridline" data-value="101" x1="0" y1="37.3" x2="296" y2="37.3" />
+              <line class="gridline" data-value="100" x1="0" y1="90.7" x2="296" y2="90.7" />
+              <polyline class="raw" points="0.0,64.0 10.2,58.7 20.4,64.0 30.6,58.7 40.8,53.3 51.0,58.7 61.2,58.7 71.4,48.0 81.7,53.3 91.9,53.3 102.1,58.7 112.3,48.0 122.5,48.0 132.7,42.7 142.9,53.3 153.1,48.0 163.3,37.3 173.5,42.7 183.7,48.0 193.9,37.3 204.1,42.7 214.3,37.3 224.6,32.0 234.8,48.0 245.0,37.3 255.2,58.7 265.4,26.7 275.6,42.7 285.8,32.0 296.0,16.0" />
+              <polyline class="avg" points="0.0,64.0 10.2,61.3 20.4,62.2 30.6,61.3 40.8,59.7 51.0,59.6 61.2,59.4 71.4,57.1 81.7,56.4 91.9,54.9 102.1,54.9 112.3,54.1 122.5,52.6 132.7,50.3 142.9,51.0 153.1,50.3 163.3,48.0 173.5,45.7 183.7,45.7 193.9,44.2 204.1,44.2 214.3,41.9 224.6,39.6 234.8,41.1 245.0,40.4 255.2,41.9 265.4,40.4 275.6,40.4 285.8,39.6 296.0,37.3" />
+              <text class="ylabel" data-value="101" x="1" y="34.3">101</text>
+              <text class="ylabel" data-value="100" x="1" y="87.7">100</text>
+              <line class="axis" x1="0" y1="96" x2="296" y2="96" />
+                            <line class="tick" data-index="0" x1="0.0" y1="96" x2="0.0" y2="100" />
+              <text class="xlabel" data-index="0" x="0.0" y="112" text-anchor="start">nov 29</text>
+              <line class="tick" data-index="7" x1="71.4" y1="96" x2="71.4" y2="100" />
+              <text class="xlabel" data-index="7" x="71.4" y="112" text-anchor="middle">dec 6</text>
+              <line class="tick" data-index="14" x1="142.9" y1="96" x2="142.9" y2="100" />
+              <text class="xlabel" data-index="14" x="142.9" y="112" text-anchor="middle">dec 13</text>
+              <line class="tick" data-index="21" x1="214.3" y1="96" x2="214.3" y2="100" />
+              <text class="xlabel" data-index="21" x="214.3" y="112" text-anchor="middle">dec 20</text>
+              <line class="tick" data-index="28" x1="285.8" y1="96" x2="285.8" y2="100" />
+              <text class="xlabel" data-index="28" x="296.0" y="112" text-anchor="end">dec 27</text>
             </svg>
           </article>
 
           <article class="chart">
             <div class="chart-head">
               <span>phone time excluding social media</span>
-              <span class="figure">3.5 h/day</span>
+              <span class="figure">3.6 h/day</span>
             </div>
-            <svg viewBox="0 0 300 108" role="img" aria-label="phone time excluding social media, 29 november to 28 december 2026: estimated backfill 29 november to 21 december between 2.4 and 4.8 hours a day, then six measured points from digital wellbeing, social media excluded: 22 december about 3.3 hours, 23 december about 2.6, 24 december about 4.5, 25 december about 4.0, 26 december about 2.6, 27 december about 4.7. 28 december has no data yet">
-              <line class="gridline" x1="0" y1="28.9" x2="300" y2="28.9" />
-              <text class="ylabel" x="1" y="25.9">4h</text>
-              <polyline class="line" points="0.0,42.7 10.3,47.2 20.7,25.9 31.0,35.0 41.4,51.8 51.7,19.7 62.1,30.4 72.4,48.8 82.8,38.1 93.1,16.7 103.4,44.2 113.8,50.3 124.1,27.4 134.5,32.0 144.8,45.7 155.2,22.8 165.5,39.6 175.9,53.3 186.2,28.9 196.6,33.5 206.9,47.2 217.2,21.3 227.6,41.1 237.9,39.6 248.3,50.3 258.6,21.3 269.0,28.9 279.3,50.3 289.7,18.2" />
-              <line class="axis" x1="0" y1="90" x2="300" y2="90" />
-              <line class="tick" x1="10.3" y1="90" x2="10.3" y2="94" />
-              <text class="xlabel" x="19" y="105" text-anchor="middle">nov 30</text>
-              <line class="tick" x1="82.8" y1="90" x2="82.8" y2="94" />
-              <text class="xlabel" x="82.8" y="105" text-anchor="middle">dec 7</text>
-              <line class="tick" x1="155.2" y1="90" x2="155.2" y2="94" />
-              <text class="xlabel" x="155.2" y="105" text-anchor="middle">dec 14</text>
-              <line class="tick" x1="227.6" y1="90" x2="227.6" y2="94" />
-              <text class="xlabel" x="227.6" y="105" text-anchor="middle">dec 21</text>
+            <svg viewBox="0 0 296 114" role="img" aria-label="phone time excluding social media, 29 november to 28 december 2026. gray line is each day, estimated to 21 december then measured from digital wellbeing to 27 december, about 2.6 to 4.7 hours; black line is the 7-day rolling average, latest 3.6 hours a day. 28 december has no data yet">
+              <line class="gridline" data-value="4" x1="0" y1="36.0" x2="296" y2="36.0" />
+              <line class="gridline" data-value="3" x1="0" y1="66.0" x2="296" y2="66.0" />
+              <polyline class="raw" points="0.0,63.0 10.2,72.0 20.4,30.0 30.6,48.0 40.8,81.0 51.0,18.0 61.2,39.0 71.4,75.0 81.7,54.0 91.9,12.0 102.1,66.0 112.3,78.0 122.5,33.0 132.7,42.0 142.9,69.0 153.1,24.0 163.3,57.0 173.5,84.0 183.7,36.0 193.9,45.0 204.1,72.0 214.3,21.0 224.6,60.0 234.8,57.0 245.0,78.0 255.2,21.0 265.4,36.0 275.6,78.0 285.8,15.0" />
+              <polyline class="avg" points="0.0,63.0 10.2,67.5 20.4,55.0 30.6,53.3 40.8,58.8 51.0,52.0 61.2,50.1 71.4,51.9 81.7,49.3 91.9,46.7 102.1,49.3 112.3,48.9 122.5,51.0 132.7,51.4 142.9,50.6 153.1,46.3 163.3,52.7 173.5,55.3 183.7,49.3 193.9,51.0 204.1,55.3 214.3,48.4 224.6,53.6 234.8,53.6 245.0,52.7 255.2,50.6 265.4,49.3 275.6,50.1 285.8,49.3" />
+              <text class="ylabel" data-value="4" x="1" y="33.0">4h</text>
+              <text class="ylabel" data-value="3" x="1" y="63.0">3h</text>
+              <line class="axis" x1="0" y1="96" x2="296" y2="96" />
+                            <line class="tick" data-index="0" x1="0.0" y1="96" x2="0.0" y2="100" />
+              <text class="xlabel" data-index="0" x="0.0" y="112" text-anchor="start">nov 29</text>
+              <line class="tick" data-index="7" x1="71.4" y1="96" x2="71.4" y2="100" />
+              <text class="xlabel" data-index="7" x="71.4" y="112" text-anchor="middle">dec 6</text>
+              <line class="tick" data-index="14" x1="142.9" y1="96" x2="142.9" y2="100" />
+              <text class="xlabel" data-index="14" x="142.9" y="112" text-anchor="middle">dec 13</text>
+              <line class="tick" data-index="21" x1="214.3" y1="96" x2="214.3" y2="100" />
+              <text class="xlabel" data-index="21" x="214.3" y="112" text-anchor="middle">dec 20</text>
+              <line class="tick" data-index="28" x1="285.8" y1="96" x2="285.8" y2="100" />
+              <text class="xlabel" data-index="28" x="296.0" y="112" text-anchor="end">dec 27</text>
             </svg>
           </article>
         </div>
       </section>
 
-      <section aria-labelledby="day-heading">
+      <section class="day" aria-labelledby="day-heading">
         <h2 id="day-heading">one day</h2>
         <p class="note">
           monday to saturday: 15 hours of work, sleep is short, about 4 to
@@ -442,64 +459,28 @@
     <script>
       (function () {
         var days = ["nov 29", "nov 30", "dec 1", "dec 2", "dec 3", "dec 4", "dec 5", "dec 6", "dec 7", "dec 8", "dec 9", "dec 10", "dec 11", "dec 12", "dec 13", "dec 14", "dec 15", "dec 16", "dec 17", "dec 18", "dec 19", "dec 20", "dec 21", "dec 22", "dec 23", "dec 24", "dec 25", "dec 26", "dec 27", "dec 28"];
+        var allValues = [[13, 15, 16, 12, 14, 17, 11, 13, 16, 10, 15, 14, 12, 17, 11, 13, 15, 9, 16, 12, 10, 14, 11, 14, 17, 12, 15, 11, 16, 9], [5.0, 4.2, 3.8, 5.5, 4.6, 3.5, 5.2, 4.8, 4.0, 5.8, 3.9, 4.4, 5.0, 3.6, 5.4, 4.7, 4.1, 6.0, 3.7, 4.9, 5.3, 4.3, 5.6, 4.5, 3.5, 5.0, 4.0, 5.5, 3.8, 6.0], [185, 225, 255, 165, 205, 300, 155, 195, 245, 175, 285, 215, 150, 270, 190, 230, 295, 160, 240, 205, 152, 260, 220, 225, 275, 238, 175, 320, 210, 165], [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [8, 6, 10, 5, 7, 12, 4, 9, 6, 8, 11, 5, 7, 13, 6, 9, 10, 4, 8, 6, 5, 11, 7, 10, 6, 8, 4, 7, 5, 9], [100.5, 100.6, 100.5, 100.6, 100.7, 100.6, 100.6, 100.8, 100.7, 100.7, 100.6, 100.8, 100.8, 100.9, 100.7, 100.8, 101.0, 100.9, 100.8, 101.0, 100.9, 101.0, 101.1, 100.8, 101.0, 100.6, 101.2, 100.9, 101.1, 101.4], [3.1, 2.8, 4.2, 3.6, 2.5, 4.6, 3.9, 2.7, 3.4, 4.8, 3.0, 2.6, 4.1, 3.8, 2.9, 4.4, 3.3, 2.4, 4.0, 3.7, 2.8, 4.5, 3.2, 3.3, 2.6, 4.5, 4.0, 2.6, 4.7, null]];
+        var scales = [[8, 18], [3, 6.5], [100, 350], [-0.25, 1.35], [2, 14], [99.9, 101.7], [2, 5.2]];
+        var names = ["work", "sleep", "messages (all time)", "strength", "reply time to people", "weight", "phone time excluding social media"];
         function trim(v) {
           return (Math.round(v * 10) / 10).toString().replace(/\.0$/, "");
         }
-        var charts = [
-          {
-            name: "work",
-            min: 0, max: 18,
-            values: [13, 15, 16, 12, 14, 17, 11, 13, 16, 10, 15, 14, 12, 17, 11, 13, 15, 9, 16, 12, 10, 14, 11, 14, 17, 12, 15, 11, 16, 9],
-            format: function (v) { return trim(v) + " hrs est."; }
-          },
-          {
-            name: "sleep",
-            min: 0, max: 7,
-            values: [5.0, 4.2, 3.8, 5.5, 4.6, 3.5, 5.2, 4.8, 4.0, 5.8, 3.9, 4.4, 5.0, 3.6, 5.4, 4.7, 4.1, 6.0, 3.7, 4.9, 5.3, 4.3, 5.6, 4.5, 3.5, 5.0, 4.0, 5.5, 3.8, 6.0],
-            format: function (v) { return trim(v) + " hrs est."; }
-          },
-          {
-            name: "messages (all time)",
-            min: 0, max: 360,
-            values: [185, 225, 255, 165, 205, 300, 155, 195, 245, 175, 285, 215, 150, 270, 190, 230, 295, 160, 240, 205, 152, 260, 220, 225, 275, 238, 175, 320, 210, 165],
-            format: function (v) { return v + " messages est."; }
-          },
-          {
-            name: "strength",
-            min: -0.25, max: 1.35,
-            values: [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-            format: function (v) { return v + (v === 1 ? " workout est." : " workouts est."); }
-          },
-          {
-            name: "reply time to people",
-            min: 0, max: 15,
-            values: [8, 6, 10, 5, 7, 12, 4, 9, 6, 8, 11, 5, 7, 13, 6, 9, 10, 4, 8, 6, 5, 11, 7, 10, 6, 8, 4, 7, 5, 9],
-            format: function (v) { return v + " min est."; }
-          },
-          {
-            name: "weight",
-            min: 99.8, max: 102,
-            values: [100.5, 100.6, 100.5, 100.6, 100.7, 100.6, 100.6, 100.8, 100.7, 100.7, 100.6, 100.8, 100.8, 100.9, 100.7, 100.8, 101.0, 100.9, 100.8, 101.0, 100.9, 101.0, 101.1, 100.8, 101.0, 100.6, 101.2, 100.9, 101.1, 101.4],
-            format: function (v, i) {
-              return v.toFixed(1) + " lb" + (i === 29 ? "" : " est.");
-            }
-          },
-          {
-            name: "phone time excluding social media",
-            min: 0, max: 5.5,
-            values: [3.1, 2.8, 4.2, 3.6, 2.5, 4.6, 3.9, 2.7, 3.4, 4.8, 3.0, 2.6, 4.1, 3.8, 2.9, 4.4, 3.3, 2.4, 4.0, 3.7, 2.8, 4.5, 3.2, 3.3, 2.6, 4.5, 4.0, 2.6, 4.7, null],
-            format: function (v, i) {
-              return "about " + v.toFixed(1) + " hrs" + (i >= 23 ? "" : " est.");
-            },
-            defaultIndex: 28
-          }
+        var formats = [
+          function (v) { return trim(v) + " hrs est."; },
+          function (v) { return trim(v) + " hrs est."; },
+          function (v) { return v + " messages est."; },
+          function (v) { return v + (v === 1 ? " workout est." : " workouts est."); },
+          function (v) { return v + " min est."; },
+          function (v, i) { return v.toFixed(1) + " lb" + (i === 29 ? "" : " est."); },
+          function (v, i) { return "about " + v.toFixed(1) + " hrs" + (i >= 23 ? "" : " est."); }
         ];
         var instances = [];
         var svgs = document.querySelectorAll(".grid svg");
         Array.prototype.forEach.call(svgs, function (svg, chartIndex) {
-          var cfg = charts[chartIndex];
-          if (!cfg) return;
-          var current = typeof cfg.defaultIndex === "number" ? cfg.defaultIndex : 29;
+          var values = allValues[chartIndex];
+          var min = scales[chartIndex][0], max = scales[chartIndex][1];
+          var current = chartIndex === 6 ? 28 : 29;
+          var plotH = 96, plotW = 296;
 
           var wrap = document.createElement("div");
           wrap.className = "chart-wrap";
@@ -510,18 +491,14 @@
           wrap.setAttribute("aria-valuemax", "29");
           wrap.setAttribute("aria-valuenow", current);
           wrap.setAttribute("aria-valuetext", days[current]);
-          wrap.setAttribute(
-            "aria-label",
-            cfg.name + " chart. use the left and right arrow keys to see each day."
-          );
+          wrap.setAttribute("aria-label", names[chartIndex] + " chart. gray line is each day, black line is the 7-day rolling average. use the left and right arrow keys to see each day.");
           svg.parentNode.insertBefore(wrap, svg);
           wrap.appendChild(svg);
 
           var ns = "http://www.w3.org/2000/svg";
           var guide = document.createElementNS(ns, "line");
           guide.setAttribute("class", "guide");
-          guide.setAttribute("y1", "4");
-          guide.setAttribute("y2", "90");
+          guide.setAttribute("y1", "0");
           svg.appendChild(guide);
 
           var tooltip = document.createElement("div");
@@ -529,33 +506,89 @@
           tooltip.setAttribute("aria-hidden", "true");
           wrap.appendChild(tooltip);
 
+          function yFor(v) { return plotH - ((v - min) / (max - min)) * plotH; }
+          function points(list) {
+            var out = [];
+            list.forEach(function (v, i) {
+              if (v !== null) out.push((i * plotW / 29).toFixed(1) + "," + yFor(v).toFixed(1));
+            });
+            return out.join(" ");
+          }
+          function rolling() {
+            return values.map(function (v, i) {
+              if (v === null) return null;
+              var window = values.slice(Math.max(0, i - 6), i + 1).filter(function (x) { return x !== null; });
+              return window.reduce(function (a, b) { return a + b; }, 0) / window.length;
+            });
+          }
+          function layout() {
+            plotW = wrap.clientWidth || 296;
+            plotH = window.innerWidth <= 640 ? 78 : 96;
+            var h = plotH + 18;
+            svg.setAttribute("viewBox", "0 0 " + plotW + " " + h);
+            svg.querySelector(".raw").setAttribute("points", points(values));
+            svg.querySelector(".avg").setAttribute("points", points(rolling()));
+            var axis = svg.querySelector(".axis");
+            axis.setAttribute("x2", plotW);
+            axis.setAttribute("y1", plotH);
+            axis.setAttribute("y2", plotH);
+            Array.prototype.forEach.call(svg.querySelectorAll(".gridline"), function (el) {
+              var y = yFor(parseFloat(el.getAttribute("data-value")));
+              el.setAttribute("x2", plotW);
+              el.setAttribute("y1", y);
+              el.setAttribute("y2", y);
+            });
+            Array.prototype.forEach.call(svg.querySelectorAll(".ylabel"), function (el) {
+              el.setAttribute("y", yFor(parseFloat(el.getAttribute("data-value"))) - 3);
+            });
+            Array.prototype.forEach.call(svg.querySelectorAll(".tick"), function (el) {
+              var x = parseInt(el.getAttribute("data-index"), 10) * plotW / 29;
+              el.setAttribute("x1", x);
+              el.setAttribute("x2", x);
+              el.setAttribute("y1", plotH);
+              el.setAttribute("y2", plotH + 4);
+            });
+            Array.prototype.forEach.call(svg.querySelectorAll(".xlabel"), function (el) {
+              var i = parseInt(el.getAttribute("data-index"), 10);
+              var x = i * plotW / 29;
+              el.setAttribute("y", plotH + 16);
+              if (i === 0) { el.setAttribute("x", 0); el.setAttribute("text-anchor", "start"); }
+              else if (x > plotW - 18) { el.setAttribute("x", plotW); el.setAttribute("text-anchor", "end"); }
+              else { el.setAttribute("x", x); el.setAttribute("text-anchor", "middle"); }
+            });
+            guide.setAttribute("y2", plotH);
+          }
+
           function hide() { wrap.classList.remove("active"); }
-          instances.push({ wrap: wrap, hide: hide });
+          instances.push({ wrap: wrap, hide: hide, layout: layout, refresh: function () {
+            layout();
+            if (wrap.classList.contains("active")) show(current);
+          } });
 
           function show(i) {
             current = Math.max(0, Math.min(29, i));
             instances.forEach(function (inst) {
               if (inst.wrap !== wrap) inst.hide();
             });
-            var x = Math.max(0.5, Math.min(299.5, current * 300 / 29));
+            var x = Math.max(0.5, Math.min(plotW - 0.5, current * plotW / 29));
             guide.setAttribute("x1", x);
             guide.setAttribute("x2", x);
-            var v = cfg.values[current];
-            var y = v === null ? 90 : 90 - ((v - cfg.min) / (cfg.max - cfg.min)) * 84;
+            var v = values[current];
+            var y = v === null ? plotH : yFor(v);
             tooltip.textContent = v === null
               ? days[current] + ": no data yet"
-              : days[current] + ": " + cfg.format(v, current);
+              : days[current] + ": " + formats[chartIndex](v, current);
             wrap.setAttribute("aria-valuenow", current);
             wrap.setAttribute("aria-valuetext", tooltip.textContent);
             wrap.classList.add("active");
             var rect = wrap.getBoundingClientRect();
-            var px = (x / 300) * rect.width;
+            var px = (x / plotW) * rect.width;
             var half = tooltip.offsetWidth / 2;
-            var left = Math.max(2, Math.min(rect.width - tooltip.offsetWidth - 2, px - half));
+            var left = Math.max(0, Math.min(rect.width - tooltip.offsetWidth, px - half));
             tooltip.style.left = left + "px";
-            var pointY = (y / 108) * rect.height;
-            var top = pointY - tooltip.offsetHeight - 8;
-            if (top < -6) top = pointY + 8;
+            var pointY = (y / (plotH + 18)) * rect.height;
+            var top = pointY - tooltip.offsetHeight - 6;
+            if (top < -4) top = pointY + 6;
             tooltip.style.top = top + "px";
           }
 
@@ -584,10 +617,16 @@
             else if (e.key === "PageUp") { e.preventDefault(); show(current + 7); }
             else if (e.key === "Escape") { hide(); }
           });
-          window.addEventListener("resize", function () {
-            if (wrap.classList.contains("active")) show(current);
-          });
+          layout();
         });
+        window.addEventListener("resize", function () {
+          instances.forEach(function (inst) { inst.refresh(); });
+        });
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(function () {
+            instances.forEach(function (inst) { inst.layout(); });
+          });
+        }
       })();
     </script>
   </body>
