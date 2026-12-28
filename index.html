@@ -183,6 +183,33 @@
       .legend .sw-sleep { background: #d9d9d9; }
       .legend .sw-food { background: #9a9a9a; }
       .legend .sw-break { background: #fff; border: 1px solid #d9d9d9; }
+      .events { margin-top: 24px; }
+      .events h2 { margin: 0 0 8px; }
+      .strip {
+        overflow: hidden;
+        -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+        mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+      }
+      .strip-track {
+        display: flex;
+        gap: 8px;
+        width: max-content;
+        animation: strip-move 38s linear infinite;
+      }
+      .strip:hover .strip-track { animation-play-state: paused; }
+      .strip img {
+        width: 220px;
+        height: 124px;
+        object-fit: cover;
+        display: block;
+        filter: grayscale(1);
+        transition: filter 0.25s ease;
+      }
+      .strip img:hover { filter: grayscale(0); }
+      @keyframes strip-move {
+        from { transform: translateX(0); }
+        to { transform: translateX(-50%); }
+      }
       footer { margin-top: 28px; }
       .ambitions { margin: 0; }
       .links {
@@ -201,6 +228,10 @@
       .links .sep { color: #767676; }
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
+        .strip-track { animation: none; }
+      }
+      @media (max-width: 640px) {
+        .strip img { width: 160px; height: 92px; }
       }
       @media (max-width: 640px) {
         body { font-size: 12px; }
@@ -228,6 +259,26 @@
         <li>organised 63 events, rooms of 150+</li>
         <li>building ai, cloud and developer communities between bengaluru and kolkata</li>
       </ul>
+
+      <section class="events" aria-label="events">
+        <h2>events:</h2>
+        <div class="strip">
+          <div class="strip-track">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="demo event photo, conference audience" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="demo event photo, stage lights" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="demo event photo, people at a meetup" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="demo event photo, speaker on stage" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="demo event photo, networking" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="demo event photo, large audience" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="" aria-hidden="true" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="" aria-hidden="true" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="" aria-hidden="true" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="" aria-hidden="true" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="" aria-hidden="true" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="" aria-hidden="true" loading="lazy" />
+          </div>
+        </div>
+      </section>
 
       <section aria-label="the numbers">
         <div class="grid">
