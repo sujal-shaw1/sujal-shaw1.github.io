@@ -192,14 +192,16 @@
       }
       .strip-track {
         display: flex;
-        gap: 8px;
+        gap: 0;
         width: max-content;
-        animation: strip-move 240s linear infinite;
+        animation: strip-move 180s linear infinite;
       }
       .strip:hover .strip-track { animation-play-state: paused; }
       .strip img {
-        width: 220px;
-        height: 124px;
+        width: 150px;
+        height: 84px;
+        margin-right: 6px;
+        border-radius: 6px;
         object-fit: cover;
         display: block;
         filter: grayscale(1);
@@ -231,7 +233,7 @@
         .strip-track { animation: none; }
       }
       @media (max-width: 640px) {
-        .strip img { width: 160px; height: 92px; }
+        .strip img { width: 110px; height: 62px; }
       }
       @media (max-width: 640px) {
         body { font-size: 12px; }
