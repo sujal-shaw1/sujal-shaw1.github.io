@@ -261,6 +261,7 @@
         <li>organised 63 events, rooms of 150+</li>
         <li>building ai, cloud and developer communities between bengaluru and kolkata</li>
       </ul>
+      <p id="local-time"></p>
 
       <section class="events" aria-label="events">
         <h2>events:</h2>
@@ -800,6 +801,17 @@
             instances.forEach(function (inst) { inst.layout(); });
           });
         }
+      })();
+    </script>
+  <script>
+      (function () {
+        var el = document.getElementById("local-time");
+        function tick() {
+          var t = new Date().toLocaleTimeString("en-IN", { timeZone: "Asia/Kolkata", hour: "numeric", minute: "2-digit", second: "2-digit", hour12: true });
+          el.textContent = "bengaluru time: " + t.toLowerCase() + " ist";
+        }
+        tick();
+        setInterval(tick, 1000);
       })();
     </script>
   </body>
